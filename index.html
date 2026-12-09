@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>CM Digital | Websites that bring in work, and the tools that manage it</title>
-<meta name="description" content="I build websites for trades and small shops, fix the ones that aren't working, and add the tools that answer the phone, book the job, ask for reviews. Packages from $499 setup plus $49 a month. Based in Indiana, working anywhere. See it working before you pay.">
+<meta name="description" content="I build websites for trades and small shops, fix the ones that aren't working, and add the tools that answer the phone, book the job, ask for reviews. Packages from $499 setup plus $49 a month, or $0 down from $99 a month. Based in Indiana, working anywhere. See it working before you pay.">
 <link rel="canonical" href="https://getcmdigital.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://getcmdigital.com/">
@@ -12,7 +12,7 @@
 <meta property="og:description" content="New site, or a fix for the one you've got, plus the tools that answer, book, text back and chase reviews. Based in Indiana, working anywhere. See it working before you pay.">
 <meta name="theme-color" content="#0e1320">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"CM Digital","url":"https://getcmdigital.com/","telephone":"+1-812-582-0112","founder":{"@type":"Person","name":"Chris McCandless"},"description":"Websites, AI phone receptionists and automation for small businesses. Based in Indiana, working remotely nationwide.","areaServed":[{"@type":"Country","name":"United States"},{"@type":"State","name":"Indiana"},{"@type":"City","name":"Evansville"}],"priceRange":"$$","makesOffer":[{"@type":"Offer","name":"The Foundation","price":"499","priceCurrency":"USD","description":"$499 setup plus $49/month: a website the client owns, Google Business Profile setup and automatic Google review requests"},{"@type":"Offer","name":"The Lead Engine","price":"799","priceCurrency":"USD","description":"$799 setup plus $149/month: adds online booking, a website chat assistant, quote follow-ups and maintenance plan sign-ups"},{"@type":"Offer","name":"The 24/7 Front Desk","price":"999","priceCurrency":"USD","description":"$999 setup plus $279/month: adds a 24/7 AI phone receptionist, 14-day free trial"},{"@type":"Offer","name":"AI phone receptionist on its own","price":"149","priceCurrency":"USD","description":"$149/month, 14-day free trial"}]}
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"CM Digital","url":"https://getcmdigital.com/","telephone":"+1-812-582-0112","founder":{"@type":"Person","name":"Chris McCandless"},"description":"Websites, AI phone receptionists and automation for small businesses. Based in Indiana, working remotely nationwide.","areaServed":[{"@type":"Country","name":"United States"},{"@type":"State","name":"Indiana"},{"@type":"City","name":"Evansville"}],"priceRange":"$$","makesOffer":[{"@type":"Offer","name":"The Foundation","price":"499","priceCurrency":"USD","description":"$499 setup plus $49/month, or $0 down at $99/month: a website the client owns, Google Business Profile setup and automatic Google review requests"},{"@type":"Offer","name":"The Lead Engine","price":"799","priceCurrency":"USD","description":"$799 setup plus $149/month, or $0 down at $219/month: adds online booking, a website chat assistant, quote follow-ups and maintenance plan sign-ups"},{"@type":"Offer","name":"The 24/7 Front Desk","price":"999","priceCurrency":"USD","description":"$999 setup plus $279/month, or $0 down at $359/month: adds a 24/7 AI phone receptionist, 14-day free trial"},{"@type":"Offer","name":"AI phone receptionist on its own","price":"149","priceCurrency":"USD","description":"$149/month, 14-day free trial"}]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1205,6 +1205,9 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
 #pricing .pk-price .mo{display:inline-flex;align-items:baseline;gap:3px;white-space:nowrap}
 #pricing .pk-price .mo .n{font-size:1.55rem}
 #pricing .pk-price .per{color:var(--muted);font-size:.92rem}
+#pricing .pk-zero{margin:8px 0 0;padding:8px 11px;border-radius:9px;background:rgba(45,212,191,.08);border:1px solid rgba(45,212,191,.35);color:#cfd6e2;font-size:.88rem;line-height:1.45}
+#pricing .pk-zero b{color:var(--cream)}
+#pricing .pk-zero a{white-space:nowrap}
 #pricing .pk-ps{margin-top:12px;color:var(--muted);font-size:.94rem;line-height:1.5}
 #pricing .pk-ps+.pk-ps{margin-top:8px;color:#cfd6e2}
 #pricing .pk-ps b{color:var(--cream)}
@@ -1257,7 +1260,7 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
     <div class="section-head reveal">
       <p class="eyebrow">Pricing</p>
       <h2 class="section-title">Pick the problems <span class="accent">you want gone</span></h2>
-      <p>Start with what's costing you jobs right now. You see a working version for your business first and owe nothing until you're happy. Month to month, no long-term contracts. <em class="pk-found">Founding-client rates locked for 12 months.</em></p>
+      <p>Start with what's costing you jobs right now. You see a working version for your business first and owe nothing until you're happy. Month to month, no long-term contracts. Don't want a setup bill? Every package also comes with $0 down. <em class="pk-found">Founding-client rates locked for 12 months.</em></p>
     </div>
 
     <div class="pk-grid">
@@ -1265,6 +1268,7 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
         <h3>The Foundation</h3>
         <p class="pk-for">Get found &amp; build trust</p>
         <div class="pk-price"><span class="n">$499</span> <span class="per">setup +</span> <span class="mo"><span class="n" data-mo="49">$49</span><span class="per">/month</span></span></div>
+        <p class="pk-zero"><b>Or $0 down:</b> <span data-zero="99">$99</span> a month, no setup. The site is yours after 12 paid months. <a href="#contact" data-need="Show me a free sample of my site first" data-pkg="The Foundation, $0 down ($99 a month)">Pick $0 down &rsaquo;</a></p>
         <p class="pk-ps"><b>The problem:</b> Customers search for your trade in town and find nothing, a broken link, or a competitor with 100+ Google reviews.</p>
         <p class="pk-ps"><b>The solution:</b> A fast, phone-first website you own, a Google Business Profile that's set up right, and a review engine that asks every customer for a Google review when the job's done.</p>
         <h4>What's included</h4>
@@ -1283,6 +1287,7 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
         <h3>The Lead Engine</h3>
         <p class="pk-for">Capture every lead, follow up every quote</p>
         <div class="pk-price"><span class="n">$799</span> <span class="per">setup +</span> <span class="mo"><span class="n" data-mo="149">$149</span><span class="per">/month</span></span></div>
+        <p class="pk-zero"><b>Or $0 down:</b> <span data-zero="219">$219</span> a month, no setup. The site is yours after 12 paid months. <a href="#contact" data-need="Show me a free sample of my site first" data-pkg="The Lead Engine, $0 down ($219 a month)">Pick $0 down &rsaquo;</a></p>
         <p class="pk-ps"><b>The problem:</b> Leads slip through the cracks while you're on a job, quotes go cold because nobody had time to follow up, and repeat maintenance work gets forgotten.</p>
         <p class="pk-ps"><b>The solution:</b> Everything in The Foundation, plus online booking, automatic quote follow-ups and maintenance plan sign-ups, so the follow-up gets done without you chasing people.</p>
         <h4>What's included</h4>
@@ -1304,6 +1309,7 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
         <h3>The 24/7 Front Desk</h3>
         <p class="pk-for">Never miss a call again</p>
         <div class="pk-price"><span class="n">$999</span> <span class="per">setup +</span> <span class="mo"><span class="n">$279</span><span class="per">/month</span></span></div>
+        <p class="pk-zero"><b>Or $0 down:</b> <span data-zero="359">$359</span> a month, no setup. The site is yours after 12 paid months. <a href="#contact" data-need="Show me a free sample of my site first" data-pkg="The 24/7 Front Desk, $0 down ($359 a month)">Pick $0 down &rsaquo;</a></p>
         <p class="pk-ps"><b>The problem:</b> You're the tech, the estimator and the receptionist. When you're in a crawlspace or driving, missed calls go straight to the next shop on Google.</p>
         <p class="pk-ps"><b>The solution:</b> Your whole website and lead engine, plus a 24/7 AI phone receptionist trained on your business. It answers every call in your business's name, flags emergencies and sends the job summary straight to you.</p>
         <h4>What's included</h4>
@@ -1325,11 +1331,11 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
 
     <ol class="pk-how">
       <li><b>1. See it working:</b> I build a working sample for your business first. You owe nothing to look.</li>
-      <li><b>2. Pay at delivery:</b> Once it's live and you're happy, setup and your first month are due. On builds of $500 or more, half the setup is due when you approve the demo.</li>
-      <li><b>3. Month to month:</b> No contracts. Cancel anytime with 30 days' notice. Pay a year up front and get 2 months free.</li>
+      <li><b>2. Pay at delivery:</b> Once it's live and you're happy, setup and your first month are due. On builds of $500 or more, half the setup is due when you approve the demo. On $0 down there's no setup, just your first month at delivery.</li>
+      <li><b>3. Month to month:</b> No contracts. Cancel anytime with 30 days' notice. Pay a year up front and get 2 months free. On $0 down, if you leave in the first year you can keep the site by paying the months left.</li>
     </ol>
 
-    <p class="pk-fine reveal">Not included: online payments and an owner dashboard. Work outside your package is $75 an hour, quoted first. You own your domain, site, content and customer list.</p>
+    <p class="pk-fine reveal">Not included: online payments and an owner dashboard. Work outside your package is $75 an hour, quoted first. You own your domain, content and customer list from day one, and the site too (on $0 down, after 12 paid months).</p>
   </div>
 </section>
 
@@ -1375,7 +1381,7 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
     <div class="faq reveal">
       <details><summary>When do text alerts start?</summary><div class="fa">From day one, every lead, booking and call summary comes to your email right away. Texts from your business number (missed-call text-backs, text reminders and texted review links) need a carrier registration called 10DLC: usually $25 one time plus $15 a month, and 1 to 2 weeks to approve, sometimes longer. I file the paperwork for you on day one.</div></details>
       <details><summary>Can I add something that isn't in a package?</summary><div class="fa">Yes. Extra service or location pages are $99 each, a past-customer reactivation blast is $250 one time, and custom automations are $75 an hour, quoted up front.</div></details>
-      <details><summary>Do I actually own it?</summary><div class="fa">Yes, all of it. The domain is registered <b>in your name</b>, the site runs on <b>your own</b> hosting account, and you get every login. The content and your customer list are yours. If you ever want to move it or hand it to somebody else, it goes with you and I don't have to be involved.</div></details>
+      <details><summary>Do I actually own it?</summary><div class="fa">Yes, all of it. The domain is registered <b>in your name</b>, the site runs on <b>your own</b> hosting account, and you get every login. The content and your customer list are yours. If you ever want to move it or hand it to somebody else, it goes with you and I don't have to be involved. On $0 down, the site files are yours after 12 paid months, or sooner by paying the months left.</div></details>
       <details><summary>Is the hosting really free?</summary><div class="fa">Yes, for a normal small-business site. It runs on a free hosting tier under your account, and a site like yours stays inside it. The only thing you pay for yearly is the domain name, which runs about $12 to $20 and goes straight to the registrar, not to me.</div></details>
       <details><summary>What if you disappear?</summary><div class="fa">Fair question to ask anybody. Your site is plain, self-contained files sitting in your own account, so any developer can pick it up — there's nothing proprietary to get stuck in. You'd keep running without me. The automations and the AI line are the piece that needs someone watching them, and that's what the monthly covers; cancel it and the website keeps working.</div></details>
       <details><summary>Can I edit it myself?</summary><div class="fa">Most owners don't want to, so my default is you text me the change and it's done. If you'd rather do it yourself, say so up front and I'll build it so the parts you'll actually touch — prices, hours, photos, specials — are editable without me.</div></details>
@@ -2363,9 +2369,11 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
     var mo=card.querySelector('[data-mo]'), btn=card.querySelector('a.btn[data-pkg]');
     var base=+mo.getAttribute('data-mo'), pkg0=btn.getAttribute('data-pkg'), name=card.querySelector('h3').textContent;
     var setup=(pkg0.match(/\$[\d,]+ setup/)||[''])[0];
+    var zs=card.querySelector('[data-zero]'), za=card.querySelector('.pk-zero a[data-pkg]'), zb=zs?+zs.getAttribute('data-zero'):0;
     function upd(){
       var on=cb.checked, m=base+(on?ADD:0);
       mo.textContent='$'+m;
+      if(zs){ var z=zb+(on?ADD:0); zs.textContent='$'+z; za.setAttribute('data-pkg', name+(on?' + AI phone receptionist':'')+', $0 down ($'+z+' a month)'); }
       lab.classList.toggle('on',on);
       if(note) note.hidden=!on;
       btn.setAttribute('data-pkg', on ? name+' + AI phone receptionist ('+setup+' + $'+m+' a month)' : pkg0);
