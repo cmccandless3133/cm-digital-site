@@ -148,3 +148,25 @@ h3{font-size:1.4rem}
   .wm-text{font-size:1.2rem}
 }
 @media (prefers-reduced-motion:reduce){.pulse{animation:none}html{scroll-behavior:auto}}
+
+/* ===== CM Digital sample additions (v2) ===== */
+.demo-form input,.demo-form textarea,.demo-form select{cursor:auto;opacity:1}
+.demo-form button{cursor:pointer;background:var(--amber);color:#0E141B;border-color:transparent}
+.demo-form button:hover{filter:brightness(1.06)}
+.demo-form button:focus-visible,.callbar a:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.form-thanks{margin:0;padding:12px 14px;border-left:4px solid var(--amber);background:rgba(245,166,35,.16);color:#FFE3B0;font-weight:600;line-height:1.4}
+.form-thanks[hidden]{display:none}
+.cm-credit{grid-column:1/-1;margin-top:22px;padding:16px 0 56px;border-top:1px solid rgba(128,128,128,.32);font-size:13.5px;line-height:1.5}
+.cm-credit p{margin:0 0 6px}
+.cm-credit .cm-sample{font-weight:700}
+.cm-credit .cm-src{opacity:.8}
+.cm-credit a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.callbar{display:none}
+@media (max-width:768px){
+body{padding-bottom:64px}
+.cm-credit{padding-bottom:8px}
+.callbar{display:flex;align-items:center;position:fixed;left:0;right:0;bottom:0;z-index:2147483000;height:64px;padding:0 200px 0 12px;background:var(--ink);border-top:1px solid var(--line);box-shadow:0 -6px 18px rgba(0,0,0,.14)}
+.callbar a{flex:1;min-width:0;height:46px;display:flex;align-items:center;justify-content:center;padding:0 10px;border-radius:6px;background:var(--amber);color:#0E141B;font-family:var(--head);font-weight:800;font-size:15px;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap;text-decoration:none;overflow:hidden}
+}
+@media (max-width:359px){.callbar a{font-size:13px;padding:0 6px}}
+picture{display:contents}.callout.urgent{border-left:4px solid var(--amber);background:rgba(245,166,35,.12);padding:12px 14px;border-radius:4px}

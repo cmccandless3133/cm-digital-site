@@ -1,5 +1,5 @@
-@font-face{font-family:"Archivo";src:url(assets/fonts/archivo.woff) format("woff");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
-@font-face{font-family:"Inter";src:url(assets/fonts/inter.woff) format("woff");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Archivo";src:url(assets/fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:"Inter";src:url(assets/fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
 :root{--slate:#F3F5F7;--slate2:#E6EBF0;--steel:#2F4B66;--steel2:#4C7AA3;--copper:#B8733E;--copper-d:#99592B;--ink:#1D2A36;--muted:#566574;--line:#D3DBE3;
 --head:"Archivo",system-ui,sans-serif;--body:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
 *{box-sizing:border-box}
@@ -82,3 +82,25 @@ h2{font-size:clamp(1.7rem,4.6vw,2.5rem);font-weight:750}
  .services,.facts,.quote{padding:80px 0}
 }
 @media (max-width:420px){.mark-text{font-size:.86rem}.mark-text b{font-size:.98rem}.btn-sm{padding:9px 11px;font-size:.8rem}}
+
+/* ===== CM Digital sample additions (v2) ===== */
+.demo-form input,.demo-form textarea,.demo-form select{cursor:auto;opacity:1}
+.demo-form button{cursor:pointer;background:var(--copper);color:#fff;border-color:transparent}
+.demo-form button:hover{filter:brightness(1.06)}
+.demo-form button:focus-visible,.callbar a:focus-visible{outline:3px solid var(--steel2);outline-offset:2px}
+.form-thanks{margin:0;padding:12px 14px;border-left:4px solid var(--steel2);background:#EAF1F7;color:var(--steel);font-weight:600;line-height:1.4}
+.form-thanks[hidden]{display:none}
+.cm-credit{grid-column:1/-1;margin-top:22px;padding:16px 0 56px;border-top:1px solid rgba(128,128,128,.32);font-size:13.5px;line-height:1.5}
+.cm-credit p{margin:0 0 6px}
+.cm-credit .cm-sample{font-weight:700}
+.cm-credit .cm-src{opacity:.8}
+.cm-credit a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.callbar{display:none}
+@media (max-width:768px){
+body{padding-bottom:64px}
+.cm-credit{padding-bottom:8px}
+.callbar{display:flex;align-items:center;position:fixed;left:0;right:0;bottom:0;z-index:2147483000;height:64px;padding:0 200px 0 12px;background:var(--steel);border-top:1px solid var(--steel2);box-shadow:0 -6px 18px rgba(0,0,0,.14)}
+.callbar a{flex:1;min-width:0;height:46px;display:flex;align-items:center;justify-content:center;padding:0 10px;border-radius:4px;background:var(--copper);color:#fff;font-family:var(--head);font-weight:700;font-size:15px;letter-spacing:0;white-space:nowrap;text-decoration:none;overflow:hidden}
+}
+@media (max-width:359px){.callbar a{font-size:13px;padding:0 6px}}
+

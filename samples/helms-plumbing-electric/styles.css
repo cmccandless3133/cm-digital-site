@@ -1,6 +1,6 @@
-@font-face{font-family:"Zilla Slab";src:url(assets/fonts/zilla-600.woff) format("woff");font-weight:600;font-display:swap}
-@font-face{font-family:"Zilla Slab";src:url(assets/fonts/zilla-700.woff) format("woff");font-weight:700;font-display:swap}
-@font-face{font-family:"Libre Franklin";src:url(assets/fonts/franklin.woff) format("woff");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Zilla Slab";src:url(assets/fonts/zilla-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Zilla Slab";src:url(assets/fonts/zilla-700.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Libre Franklin";src:url(assets/fonts/franklin.woff2) format("woff2");font-weight:100 900;font-display:swap}
 :root{--cream:#F4EEE2;--cream2:#EBE2D0;--paper:#FBF8F1;--navy:#1E2F4D;--navy2:#2C4470;--brass:#C19A4B;--brass-d:#9A7630;--ink:#24282F;--muted:#5A5E66;--line:#D8CCB2;
 --slab:"Zilla Slab",Rockwell,Georgia,serif;--sans:"Libre Franklin",system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
 *{box-sizing:border-box}
@@ -87,3 +87,25 @@ h2{font-size:clamp(1.7rem,5vw,2.5rem)}
  .job-grid{grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
  .foot-top{display:flex;justify-content:space-between;align-items:baseline}
 }
+
+/* ===== CM Digital sample additions (v2) ===== */
+.demo-form input,.demo-form textarea,.demo-form select{cursor:auto;opacity:1}
+.demo-form button{cursor:pointer;background:var(--brass);color:var(--navy);border-color:transparent}
+.demo-form button:hover{filter:brightness(1.06)}
+.demo-form button:focus-visible,.callbar a:focus-visible{outline:3px solid var(--brass-d);outline-offset:2px}
+.form-thanks{margin:0;padding:12px 14px;border-left:4px solid var(--brass-d);background:var(--cream2);color:var(--navy);font-weight:600;line-height:1.4}
+.form-thanks[hidden]{display:none}
+.cm-credit{grid-column:1/-1;margin-top:22px;padding:16px 0 56px;border-top:1px solid rgba(128,128,128,.32);font-size:13.5px;line-height:1.5}
+.cm-credit p{margin:0 0 6px}
+.cm-credit .cm-sample{font-weight:700}
+.cm-credit .cm-src{opacity:.8}
+.cm-credit a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.callbar{display:none}
+@media (max-width:768px){
+body{padding-bottom:64px}
+.cm-credit{padding-bottom:8px}
+.callbar{display:flex;align-items:center;position:fixed;left:0;right:0;bottom:0;z-index:2147483000;height:64px;padding:0 200px 0 12px;background:var(--navy);border-top:1px solid var(--brass);box-shadow:0 -6px 18px rgba(0,0,0,.14)}
+.callbar a{flex:1;min-width:0;height:46px;display:flex;align-items:center;justify-content:center;padding:0 10px;border-radius:0;background:var(--brass);color:var(--navy);font-family:var(--sans);font-weight:800;font-size:15px;letter-spacing:0;white-space:nowrap;text-decoration:none;overflow:hidden}
+}
+@media (max-width:359px){.callbar a{font-size:13px;padding:0 6px}}
+@media (max-width:768px){.callbar a{font-size:13.5px;padding:0 6px}}

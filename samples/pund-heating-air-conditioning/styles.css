@@ -1,8 +1,8 @@
-@font-face{font-family:"Libre Baskerville";src:url(assets/fonts/baskerville.woff) format("woff");font-weight:400 700;font-style:normal;font-display:swap}
-@font-face{font-family:"Libre Baskerville";src:url(assets/fonts/baskerville-italic.woff) format("woff");font-weight:400 700;font-style:italic;font-display:swap}
-@font-face{font-family:"Alegreya Sans";src:url(assets/fonts/alegreyasans-400.woff) format("woff");font-weight:400;font-display:swap}
-@font-face{font-family:"Alegreya Sans";src:url(assets/fonts/alegreyasans-500.woff) format("woff");font-weight:500;font-display:swap}
-@font-face{font-family:"Alegreya Sans";src:url(assets/fonts/alegreyasans-700.woff) format("woff");font-weight:700;font-display:swap}
+@font-face{font-family:"Libre Baskerville";src:url(assets/fonts/baskerville.woff2) format("woff2");font-weight:400 700;font-style:normal;font-display:swap}
+@font-face{font-family:"Libre Baskerville";src:url(assets/fonts/baskerville-italic.woff2) format("woff2");font-weight:400 700;font-style:italic;font-display:swap}
+@font-face{font-family:"Alegreya Sans";src:url(assets/fonts/alegreyasans-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Alegreya Sans";src:url(assets/fonts/alegreyasans-500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Alegreya Sans";src:url(assets/fonts/alegreyasans-700.woff2) format("woff2");font-weight:700;font-display:swap}
 :root{--stone:#efe8dc;--stone-2:#e5dccb;--paper:#faf6ef;--maroon:#6e1f2a;--maroon-d:#521620;--gold:#b8954a;--gold-d:#8f7032;--ink:#2b2220;--muted:#6a5c55;--line:#cdbfa6;--serif:"Libre Baskerville",Georgia,serif;--sans:"Alegreya Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -97,3 +97,25 @@ a{color:inherit}
   .contact__card{padding:44px 40px}
   .foot__grid{grid-template-columns:1fr 1fr;gap:48px}
 }
+
+/* ===== CM Digital sample additions (v2) ===== */
+.demo-form input,.demo-form textarea,.demo-form select{cursor:auto;opacity:1}
+.demo-form button{cursor:pointer;background:var(--maroon);color:#fff;border-color:transparent}
+.demo-form button:hover{filter:brightness(1.06)}
+.demo-form button:focus-visible,.callbar a:focus-visible{outline:3px solid var(--gold-d);outline-offset:2px}
+.form-thanks{margin:0;padding:12px 14px;border-left:4px solid var(--gold-d);background:var(--stone);color:var(--maroon);font-weight:600;line-height:1.4}
+.form-thanks[hidden]{display:none}
+.cm-credit{grid-column:1/-1;margin-top:22px;padding:16px 0 56px;border-top:1px solid rgba(128,128,128,.32);font-size:13.5px;line-height:1.5}
+.cm-credit p{margin:0 0 6px}
+.cm-credit .cm-sample{font-weight:700}
+.cm-credit .cm-src{opacity:.8}
+.cm-credit a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.callbar{display:none}
+@media (max-width:768px){
+body{padding-bottom:64px}
+.cm-credit{padding-bottom:8px}
+.callbar{display:flex;align-items:center;position:fixed;left:0;right:0;bottom:0;z-index:2147483000;height:64px;padding:0 200px 0 12px;background:var(--paper);border-top:1px solid var(--line);box-shadow:0 -6px 18px rgba(0,0,0,.14)}
+.callbar a{flex:1;min-width:0;height:46px;display:flex;align-items:center;justify-content:center;padding:0 10px;border-radius:2px;background:var(--maroon);color:#fff;font-family:var(--sans);font-weight:700;font-size:15px;letter-spacing:0;white-space:nowrap;text-decoration:none;overflow:hidden}
+}
+@media (max-width:359px){.callbar a{font-size:13px;padding:0 6px}}
+header.head{position:sticky;top:0;z-index:40}.contact__dl a{color:inherit}
