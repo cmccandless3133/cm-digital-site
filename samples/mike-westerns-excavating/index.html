@@ -47,7 +47,7 @@ header .w{display:flex;align-items:center;justify-content:space-between;gap:12px
 .row:hover{background:rgba(255,255,255,.13)}
 .row .ib{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:rgba(255,255,255,.12);flex:none}
 .row b{display:block;font-size:15.5px}.row small{color:rgba(255,255,255,.7);font-size:13px}
-.row .tg{margin-left:auto}
+.row,.mini{flex-wrap:wrap;row-gap:8px}.row>span:nth-child(2),.mini>span:nth-child(2){flex:1 1 150px}.row .tg,.mini .tg{flex:none;margin-left:auto}
 .tg{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.02em;border-radius:999px;padding:3px 9px;white-space:nowrap}
 .tg.inc{background:#dcfce7;color:#166534}.tg.add{background:#fef3c7;color:#92400e}
 section.s{padding:56px 0}
@@ -117,15 +117,15 @@ tr:last-child td,tr:last-child th{border-bottom:0}
 .area{display:flex;align-items:center;gap:14px;margin:6px 0 16px}
 .area .ib{width:50px;height:50px;border-radius:15px;display:grid;place-items:center;background:color-mix(in srgb,var(--c2) 12%,#fff);color:var(--c2)}
 .area b{font-size:19px;display:block}.area span{color:var(--mut);font-size:14.5px}
-footer{background:#0b1020;color:rgba(255,255,255,.7);font-size:13.5px;padding:34px 0 150px}
+footer{background:#0b1020;color:rgba(255,255,255,.7);font-size:13.5px;padding:34px 0 210px}
 footer b{color:#fff}footer a{color:#fff}
 footer .fb{display:flex;align-items:center;gap:10px;margin-bottom:12px;color:#fff;font-weight:800;font-size:16px}
 footer .upd{margin-top:14px;display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);color:#fff;border-radius:999px;padding:8px 14px;font-weight:700;font-size:13.5px}
 footer .upd .i{width:16px;height:16px}
-.bar{position:fixed;left:0;right:0;bottom:0;z-index:45;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid rgba(15,23,42,.08);display:grid;grid-template-columns:1.4fr 1fr;gap:10px}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:45;padding:10px 12px calc(70px + env(safe-area-inset-bottom));background:rgba(255,255,255,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid rgba(15,23,42,.08);display:grid;grid-template-columns:1.4fr 1fr;gap:10px}
 .bar .btn{padding:14px 10px;font-size:16px;border-radius:14px}
 .bar .b2{background:var(--ink);color:#fff}
-.fab{position:fixed;right:16px;bottom:88px;z-index:46;width:60px;height:60px;border-radius:50%;border:0;display:grid;place-items:center;color:var(--on);background:linear-gradient(135deg,var(--c2),color-mix(in srgb,var(--c2) 75%,var(--c1)));box-shadow:0 16px 30px -10px var(--c2)}
+.fab{position:fixed;right:16px;bottom:150px;z-index:46;width:60px;height:60px;border-radius:50%;border:0;display:grid;place-items:center;color:var(--on);background:linear-gradient(135deg,var(--c2),color-mix(in srgb,var(--c2) 75%,var(--c1)));box-shadow:0 16px 30px -10px var(--c2)}
 .fab .i{width:27px;height:27px}
 .fab:after{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid var(--c2);opacity:.5;animation:ping 2.4s infinite}
 .fab .badge{position:absolute;top:-4px;right:-4px;background:#fff;color:var(--ink);font-size:10.5px;font-weight:800;border-radius:999px;padding:2px 6px;box-shadow:0 2px 6px rgba(0,0,0,.2)}
@@ -152,7 +152,7 @@ footer .upd .i{width:16px;height:16px}
  .btnrow{grid-template-columns:auto auto;justify-content:start}
  .plan{flex-direction:row;align-items:center;justify-content:space-between;padding:30px 34px}.plan .btn{flex:none}
  section.s{padding:84px 0}
- .bar{display:none}.fab{bottom:24px;right:24px}
+ .bar{display:none}.fab{bottom:84px;right:24px}
  footer{padding-bottom:40px}
  .sheet{left:50%;right:auto;bottom:auto;top:50%;width:480px;border-radius:26px;transform:translate(-50%,-44%) scale(.96);opacity:0;pointer-events:none;transition:transform .22s,opacity .22s}
  .sheet.on{transform:translate(-50%,-50%);opacity:1;pointer-events:auto}.grab{display:none}
@@ -173,9 +173,9 @@ footer .upd .i{width:16px;height:16px}
 <div class="reach"><h3>Ways customers reach you</h3>
 <button class="row" data-info="call"><span class="ib"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.5 16.4v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 1.6 3.7 2 2 0 0 1 3.6 1.5h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L7.5 9.4a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.8 2z"/></svg></span><span><b>Tap to call</b><small>One tap from any phone</small></span><span class="tg inc">Included</span></button>
 <button class="row" data-info="form"><span class="ib"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="M22 7l-10 6.5L2 7"/></svg></span><span><b>Quote requests</b><small>Goes straight to your email</small></span><span class="tg inc">Included</span></button>
-<button class="row" data-info="aicall"><span class="ib"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 15l.8 2.2 2.2.8-2.2.8L19 21l-.8-2.2-2.2-.8 2.2-.8z"/></svg></span><span><b>AI call assistant</b><small>Answers when you can&rsquo;t</small></span><span class="tg add">Add-on</span></button>
-<button class="row" data-info="book"><span class="ib"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="17" rx="2.5"/><path d="M16 2.5v4M8 2.5v4M3 10h18"/></svg></span><span><b>Online booking</b><small>Customers pick a time</small></span><span class="tg add">Add-on</span></button>
-<button class="row" data-info="chat"><span class="ib"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 14.5a2 2 0 0 1-2 2H8l-5 4.5V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><span><b>Website chat</b><small>Answers questions any hour</small></span><span class="tg add">Add-on</span></button>
+<button class="row" data-info="aicall"><span class="ib"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 15l.8 2.2 2.2.8-2.2.8L19 21l-.8-2.2-2.2-.8 2.2-.8z"/></svg></span><span><b>AI call assistant</b><small>Answers when you can&rsquo;t</small></span><span class="tg add">Optional add-on</span></button>
+<button class="row" data-info="book"><span class="ib"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="17" rx="2.5"/><path d="M16 2.5v4M8 2.5v4M3 10h18"/></svg></span><span><b>Online booking</b><small>Customers pick a time</small></span><span class="tg add">Optional add-on</span></button>
+<button class="row" data-info="chat"><span class="ib"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 14.5a2 2 0 0 1-2 2H8l-5 4.5V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><span><b>Website chat</b><small>Answers questions any hour</small></span><span class="tg add">Optional add-on</span></button>
 </div></div></div>
 <main>
 <section class="s"><div class="w rev">
@@ -191,7 +191,7 @@ footer .upd .i{width:16px;height:16px}
 <div class="feat"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Answers common questions like a real person</span></div>
 <div class="feat"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Emails you a summary right after each call</span></div></div>
 <div class="btnrow"><button class="btn btn-main" data-info="aicall"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 15l.8 2.2 2.2.8-2.2.8L19 21l-.8-2.2-2.2-.8 2.2-.8z"/></svg> How it works <span class="tap">i</span></button></div>
-<button class="mini" data-info="textback"><span class="ib"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 14.5a2 2 0 0 1-2 2H8l-5 4.5V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2zM7.5 8.5h9M7.5 12h6"/></svg></span><span><b>Missed-call text-back</b><small>Texts back callers you missed</small></span><span class="tg add" style="margin-left:auto">Add-on</span></button>
+<button class="mini" data-info="textback"><span class="ib"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 14.5a2 2 0 0 1-2 2H8l-5 4.5V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2zM7.5 8.5h9M7.5 12h6"/></svg></span><span><b>Missed-call text-back</b><small>Texts back callers you missed</small></span><span class="tg add">Optional add-on</span></button>
 </div>
 <div class="phone" aria-hidden="true"><div class="top"><span class="dot"></span>Sample call, answered by the assistant</div>
 <div class="bub"><small>Assistant</small>Thanks for calling Mike Western&#x27;s Excavating. How can I help?</div>
@@ -200,7 +200,7 @@ footer .upd .i{width:16px;height:16px}
 <div class="sum"><b><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="M22 7l-10 6.5L2 7"/></svg> Summary sent to your email</b>Caller name, callback number, address and what they need, right after the call.</div>
 </div></div></section>
 <section class="s" id="req"><div class="w two rev">
-<div class="card"><div class="ch"><h3>Book an estimate visit</h3><span class="tg add">Add-on</span></div><p class="sub" style="margin:0;font-size:15px">Pick a day and a time window. We confirm it with you.</p><span class="fl">Day</span><div class="days" id="days"></div><span class="fl">Time window</span><div class="wins"><button type="button" class="opt on">Morning<small>8 AM to 12 PM</small></button><button type="button" class="opt">Afternoon<small>12 PM to 5 PM</small></button></div><button class="btn btn-acc" data-info="book"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="17" rx="2.5"/><path d="M16 2.5v4M8 2.5v4M3 10h18"/></svg> Request this time <span class="tap">i</span></button></div>
+<div class="card"><div class="ch"><h3>Book an estimate visit</h3><span class="tg add">Optional add-on</span></div><p class="sub" style="margin:0;font-size:15px">Pick a day and a time window. We confirm it with you.</p><span class="fl">Day</span><div class="days" id="days"></div><span class="fl">Time window</span><div class="wins"><button type="button" class="opt on">Morning<small>8 AM to 12 PM</small></button><button type="button" class="opt">Afternoon<small>12 PM to 5 PM</small></button></div><button class="btn btn-acc" data-info="book"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="17" rx="2.5"/><path d="M16 2.5v4M8 2.5v4M3 10h18"/></svg> Request this time <span class="tap">i</span></button></div>
 <div class="card"><div class="ch"><h3>Ask for a quote</h3><span class="tg inc">Included</span></div><p class="sub" style="margin:0 0 6px;font-size:15px">Tell us about the job and we&rsquo;ll get back to you.</p>
 <form id="f"><input name="n" placeholder="Your name" autocomplete="off"><input name="p" placeholder="Phone number" inputmode="tel" autocomplete="off"><textarea name="m" placeholder="What&rsquo;s going on?"></textarea><button class="btn btn-dark" type="submit"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="M22 7l-10 6.5L2 7"/></svg> Send request</button></form></div>
 </div></section>
