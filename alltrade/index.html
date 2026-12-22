@@ -1,4 +1,4 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html><html lang="en"><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>AllTrade HVAC Demo</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -10,9 +10,9 @@
 :root{
   color-scheme:light;
   --ink:#0f2a44;      /* navy: type, header */
-  --flame:#e8590c;    /* heat accent: primary actions */
+  --flame:#c2410c;    /* heat accent: primary actions */
   --flame-d:#c2410c;
-  --ice:#0b7fb5;      /* cool accent: secondary, links */
+  --ice:#0a6f9f;      /* cool accent: secondary, links */
   --bg:#f3f6f9;       /* cool-tinted neutral */
   --paper:#ffffff;
   --line:#d6e0ea;
@@ -223,7 +223,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--ice);outline:none;box
 .rec.fresh{border-color:#fdba74;animation:glow 1.6s ease-in-out 4}
 @keyframes glow{50%{box-shadow:0 0 0 4px rgba(253,186,116,.35)}}
 .newb{display:inline-block;background:#fdba74;color:var(--dark);font-size:11px;font-weight:800;letter-spacing:.08em;border-radius:5px;padding:1px 6px;margin-left:6px;vertical-align:2px}
-.urg{display:inline-block;background:#ef4444;color:#fff;font-size:11px;font-weight:800;letter-spacing:.06em;border-radius:5px;padding:1px 6px;margin-left:6px;vertical-align:2px}
+.urg{display:inline-block;background:#dc2626;color:#fff;font-size:11px;font-weight:800;letter-spacing:.06em;border-radius:5px;padding:1px 6px;margin-left:6px;vertical-align:2px}
 .st{align-self:start;font-size:12px;font-weight:700;border-radius:999px;padding:3px 9px;background:rgba(255,255,255,.1);white-space:nowrap}
 .st.s0{background:rgba(253,186,116,.2);color:#fdba74}
 .st.s1{background:rgba(125,211,252,.18);color:#7dd3fc}
@@ -269,6 +269,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--ice);outline:none;box
 .csheet .say{background:var(--soft);border-radius:12px;padding:10px 12px;margin-top:12px;font-size:15px;color:var(--ink)}
 .csheet .acts2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
 .csheet .x2{display:block;width:100%;margin-top:10px;background:transparent;border:0;color:var(--muted);font-weight:700;min-height:44px;cursor:pointer}
+.tiles .hot span{color:#fff}.urgbox .fine{color:#4a5a6b}.stars{color:#9a6700}[tabindex="-1"]:focus{outline:none}
 </style>
 
 <div class="demobar gut">
@@ -521,7 +522,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--ice);outline:none;box
           <label class="f" style="flex:1 1 150px">Filter size<input type="text" id="fiSize" placeholder="16x25x1"></label>
           <label class="f" style="flex:1 1 150px">Every
             <select id="fiEvery"><option>30 days</option><option selected>90 days</option><option>6 months</option></select></label>
-          <label class="f" style="flex:1 1 170px">Mobile number<input type="tel" id="fiPhone"></label>
+          <label class="f" style="flex:1 1 170px">Mobile number<input type="tel" id="fiPhone" autocomplete="tel"></label>
           <button class="btn line" type="button" id="fiGo" style="flex:1 1 140px">Remind me</button>
         </div>
         <p class="err" id="fiErr" role="alert"></p>
@@ -561,7 +562,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--ice);outline:none;box
       <h2>Reviews</h2>
       <div class="card rating">
         <span class="big">4.7</span>
-        <div><div class="stars" aria-label="4.7 out of 5 stars">★★★★★</div><div style="color:var(--muted)">from 10 Google reviews</div></div>
+        <div><div class="stars" role="img" aria-label="4.7 out of 5 stars">★★★★★</div><div style="color:var(--muted)">from 10 Google reviews</div></div>
         <a class="btn line" href="https://www.google.com/search?q=AllTrade+Heating+and+Air+Fort+Branch+IN" target="_blank" rel="noopener">Read them on Google</a>
       </div>
       <p class="fine">On the live site your newest Google reviews show here on their own. After every job, the customer gets a text asking for a review, so this number keeps climbing.</p>
@@ -610,7 +611,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--ice);outline:none;box
   <button type="button" class="chatbtn" id="chatBtn" aria-label="Open chat">Chat</button>
   <div class="chat" id="chat" hidden role="dialog" aria-label="Chat with AllTrade">
     <header><div><b>Ask AllTrade</b><small>AI assistant · answers 24/7</small></div><button type="button" class="x" id="chatX" aria-label="Close chat">×</button></header>
-    <div class="msgs" id="msgs"></div>
+    <div class="msgs" id="msgs" role="log" aria-live="polite" aria-label="Messages"></div>
     <div class="quick" id="quick">
       <button type="button">My furnace stopped</button>
       <button type="button">What areas do you cover?</button>
@@ -721,8 +722,9 @@ var getTuDay=chipGroup('tuDay');
 /* ---------- Call buttons: show the number (a preview can't always dial) ---------- */
 var lastFocus=null;
 document.body.appendChild($('csheet')); /* keep it above every view and the bottom bar */
-function openCall(){lastFocus=document.activeElement;$('csheet').hidden=false;$('csCopy').textContent='Copy number';$('csCall').focus();}
-function closeCall(){$('csheet').hidden=true;if(lastFocus&&lastFocus.focus)lastFocus.focus();}
+function openCall(){lastFocus=document.activeElement;$('csheet').hidden=false;callBehind(true);$('csCopy').textContent='Copy number';$('csCall').focus();}
+function callBehind(on){[].forEach.call(document.body.children,function(e){if(e!==$('csheet')&&e!==$('toast'))e.inert=on;});}
+function closeCall(){$('csheet').hidden=true;callBehind(false);if(lastFocus&&lastFocus.focus)lastFocus.focus();}
 document.addEventListener('click',function(e){
   var a=e.target.closest('a[href^="tel:"]');
   if(!a||a.id==='csCall')return;
@@ -971,6 +973,25 @@ $('today').addEventListener('click',function(e){
 });
 $('q').addEventListener('input',renderList);
 $('list').addEventListener('click',function(e){var c=e.target.closest('.rec');if(!c)return;if(c.dataset.b){cur=c.dataset.b;renderTabs();$('bnote').textContent=BOARDS[cur].note;}openId=c.dataset.id;var r=find(cur,openId);if(r)r.fresh=false;renderDetail();window.scrollTo(0,0);});
+/* boards are redrawn on every change, so put keyboard focus back where it was */
+(function(){
+  var was=null;
+  function key(b){var k=null;['data-b','data-s','data-jump','data-camp','data-act'].some(function(n){if(b.hasAttribute(n)){k='#view-owner ['+n+'="'+b.getAttribute(n)+'"]';return true;}});return k;}
+  function back(k){setTimeout(function(){
+    if(document.activeElement&&document.activeElement!==document.body&&document.contains(document.activeElement)&&document.activeElement.offsetParent!==null)return;
+    var el=(k&&document.querySelector(k))||document.querySelector('#detail:not([hidden]) .back')||document.querySelector('#tabs button');
+    if(el)el.focus({preventScroll:true});
+    if(el&&el.disabled){el=el.parentNode;el.tabIndex=-1;el.focus({preventScroll:true});}
+  },0);}
+  $('view-owner').addEventListener('click',function(e){
+    var b=e.target.closest('button');if(!b)return;
+    if(b.classList.contains('rec')){was=b.dataset.id;back('#detail .back');return;}
+    if(b.dataset.act==='back'){back('#list .rec[data-id="'+was+'"]');return;}
+    if(b.dataset.clear){back('#tabs [aria-current="true"]');return;}
+    back(key(b));
+  },true);
+  $('view-owner').addEventListener('change',function(e){if(e.target.id==='stSel')back('#stSel');},true);
+})();
 function find(b,id){return R[b].filter(function(x){return x.id===id;})[0];}
 function fill(t,r){return t.replace(/\{first\}/g,first(r.name)).replace(/\{id\}/g,r.id).replace(/\{when\}/g,r.sched||'the time we agreed').replace(/\{tech\}/g,r.tech||'Kyle');}
 $('detail').addEventListener('click',function(e){
@@ -1005,7 +1026,7 @@ function success(box,title,ref,lines,preview){
   box.innerHTML='<div class="success"><h3>'+esc(title)+'</h3><p class="ref">Reference '+esc(ref)+'</p>'+lines+
     (preview?'<div class="preview"><small>Text you\'ll get</small>'+esc(preview)+'</div>':'')+
     '<p class="fine">Demo: tap <b>Owner</b> at the top to see it land on AllTrade\'s board.</p></div>';
-  box.hidden=false;box.scrollIntoView({behavior:'smooth',block:'nearest'});
+  box.hidden=false;box.tabIndex=-1;box.focus({preventScroll:true});box.scrollIntoView({behavior:'smooth',block:'nearest'});
 }
 function bad(id,msg){$(id).textContent=msg;return false;}
 function add(board,rec){rec.fresh=true;rec.at=nowLabel();rec.log=[{t:rec.at,m:'Came in from '+(rec.src||'the website')}];R[board].unshift(rec);cur=board;filter=null;focus=null;openId=null;}
@@ -1132,8 +1153,8 @@ function reply(text){
   if(/hour|open/.test(t)){say('The office is open Monday to Friday, 8:00 to 4:30. Emergency service is 24/7.');return;}
   say('I can help with repairs, tune-ups, new systems, financing and the Comfort Club. What\'s going on with your heating or air?');
 }
-$('chatBtn').addEventListener('click',function(){var c=$('chat');c.hidden=!c.hidden;if(!c.hidden&&!$('msgs').children.length)say('Hi! I\'m AllTrade\'s assistant. I can answer questions or get a tech headed your way, day or night.');});
-$('chatX').addEventListener('click',function(){$('chat').hidden=true;});
+$('chatBtn').addEventListener('click',function(){var c=$('chat');c.hidden=!c.hidden;if(!c.hidden)$('chatIn').focus();if(!c.hidden&&!$('msgs').children.length)say('Hi! I\'m AllTrade\'s assistant. I can answer questions or get a tech headed your way, day or night.');});
+$('chatX').addEventListener('click',function(){$('chat').hidden=true;$('chatBtn').focus();});
 $('quick').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;say(b.textContent,'me');reply(b.textContent);});
 $('chatForm').addEventListener('submit',function(e){e.preventDefault();var v=$('chatIn').value.trim();if(!v)return;say(v,'me');$('chatIn').value='';reply(v);});
 

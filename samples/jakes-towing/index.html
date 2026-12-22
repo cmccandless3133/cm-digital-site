@@ -19,7 +19,7 @@
 
 <header class="site-header">
 <div class="wrap header-row">
-<a class="wordmark" href="#top" aria-label="Jake's Towing and Transport, demo wordmark">
+<a class="wordmark" href="#top" aria-label="Jake's Towing &amp; Transport, demo wordmark">
 <span class="wm-mark" aria-hidden="true">J</span>
 <span class="wm-text">Jake's Towing<small>&amp; Transport</small></span>
 </a>
@@ -160,8 +160,8 @@
 <p class="callout urgent"><strong>Stranded right now?</strong> Skip the form and call <a href="tel:+18126984643">(812) 698-4643</a>. Dispatch is open 24 hours.</p>
 </div>
 <form class="demo-form" aria-labelledby="form-title" novalidate>
-<label>Your name<input type="text" placeholder="Full name"></label>
-<label>Phone number<input type="tel" placeholder="Best number to reach you"></label>
+<label>Your name<input type="text" autocomplete="name" placeholder="Full name"></label>
+<label>Phone number<input type="tel" autocomplete="tel" placeholder="Best number to reach you"></label>
 <label>Where is the vehicle?<input type="text" placeholder="Street, road or landmark"></label>
 <label>Where does it need to go?<input type="text" placeholder="Destination address"></label>
 <label>Tell dispatch what happened<textarea rows="3" placeholder="Vehicle and situation"></textarea></label>
@@ -196,7 +196,7 @@
 </div>
 </footer>
 
-<div class="callbar"><a href="tel:+18126984643" aria-label="Call Jake's Towing &amp; Transport at (812) 698-4643">Call (812) 698-4643</a></div>
+<div class="callbar"><a href="tel:+18126984643">Call (812) 698-4643</a></div>
 <script>document.querySelectorAll("form.demo-form").forEach(function(f){f.addEventListener("submit",function(e){e.preventDefault();var m=f.querySelector(".form-thanks");m.textContent="Thanks! This is a sample site, so nothing was sent.";m.hidden=false;});});</script>
 </body>
 </html>

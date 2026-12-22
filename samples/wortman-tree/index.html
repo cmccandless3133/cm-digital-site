@@ -23,7 +23,7 @@
 
 <header class="site-header">
 <div class="wrap header-row">
-<a class="wordmark" href="#top" aria-label="Wortman Tree Service demo wordmark">
+<a class="wordmark" href="#top" aria-label="Wortman Tree Service &middot; Evansville, Indiana, demo wordmark">
 <span class="wm-name">Wortman</span>
 <span class="wm-sub">Tree Service &middot; Evansville, Indiana</span>
 </a>
@@ -127,12 +127,12 @@
 <p class="eyebrow">Estimate request</p>
 <h2>Ask for an estimate</h2>
 </div>
-<form class="demo-form" aria-labelledby="demo-flag">
+<form class="demo-form" aria-label="Request an estimate">
 <p class="form-note">Tell Wortman about the tree and ask for a call back. Prefer the phone? Call <a href="tel:+18125681190">(812) 568-1190</a>.</p>
 <div class="grid">
-<label>Name<input type="text" placeholder="Your name"></label>
-<label>Phone<input type="tel" placeholder="Best phone number"></label>
-<label class="full">Property address<input type="text" placeholder="Street address in Evansville area"></label>
+<label>Name<input type="text" autocomplete="name" placeholder="Your name"></label>
+<label>Phone<input type="tel" autocomplete="tel" placeholder="Best phone number"></label>
+<label class="full">Property address<input type="text" autocomplete="street-address" placeholder="Street address in Evansville area"></label>
 <label class="full">What do you need help with?<textarea rows="4" placeholder="Describe the tree or the work you would like quoted"></textarea></label>
 </div>
 <button type="submit">Request an estimate</button>
@@ -166,7 +166,7 @@
 </div>
 </div>
 </footer>
-<div class="callbar"><a href="tel:+18125681190" aria-label="Call Wortman Tree Service at (812) 568-1190">Call (812) 568-1190</a></div>
+<div class="callbar"><a href="tel:+18125681190">Call (812) 568-1190</a></div>
 <script>document.querySelectorAll("form.demo-form").forEach(function(f){f.addEventListener("submit",function(e){e.preventDefault();var m=f.querySelector(".form-thanks");m.textContent="Thanks! This is a sample site, so nothing was sent.";m.hidden=false;});});</script>
 </body>
 </html>

@@ -105,10 +105,10 @@
   .field{margin-bottom:18px}
   .field label{display:block;font-family:var(--disp);text-transform:uppercase;letter-spacing:.07em;font-size:.74rem;color:var(--amber);margin-bottom:8px;font-weight:600}
   .field .req{color:#ff7043}
-  input[type=text],input[type=tel],input[type=email],select,textarea{width:100%;background:var(--ink);border:1px solid var(--line);border-radius:2px;color:var(--cream);font-family:var(--body);font-size:1rem;padding:12px 14px}
+  input[type=text],input[type=tel],input[type=email],select,textarea{width:100%;background:var(--ink);border:1px solid #64778d;border-radius:2px;color:var(--cream);font-family:var(--body);font-size:1rem;padding:12px 14px}
   textarea{resize:vertical;min-height:96px}
   input:focus,select:focus,textarea:focus{outline:none;border-color:var(--amber)}
-  input::placeholder,textarea::placeholder{color:#67696f}
+  input::placeholder,textarea::placeholder{color:#8b96a8;opacity:1}
   .err{color:#ff7043;font-size:.86rem;margin-top:10px;min-height:1.1em}
   .success{background:var(--panel-2);border:1px solid #54b35f;border-top:4px solid #54b35f;border-radius:3px;padding:30px 26px;text-align:center}
   .success .ck{width:54px;height:54px;border-radius:50%;background:#54b35f;margin:0 auto 14px;display:grid;place-items:center}
@@ -139,7 +139,7 @@
   .send-fail{background:var(--panel-2);border:1px solid #f59e0b;border-top:4px solid #f59e0b;border-radius:3px;padding:24px;text-align:center}
   .send-fail h3{font-family:var(--disp);text-transform:uppercase;font-size:1.2rem;color:var(--cream);margin-bottom:8px}
   .send-fail p{color:var(--muted);margin-bottom:14px}
-  footer .fmeta{color:#5c5e64;font-size:.82rem;margin-top:8px;line-height:1.8}
+  footer .fmeta{color:#93a0b4;font-size:.82rem;margin-top:8px;line-height:1.8}
 
   /* demo overlay */
   .demo-overlay{position:fixed;inset:0;z-index:100;background:var(--t-bg);overflow-y:auto;overscroll-behavior:contain}
@@ -210,7 +210,7 @@
   .bc-detail{color:var(--t-text);opacity:.82;font-size:.9rem;margin-bottom:12px}
   .bc-foot{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
   .bbadge{font-family:var(--disp);text-transform:uppercase;letter-spacing:.07em;font-size:.68rem;padding:.32em .7em;border-radius:2px;font-weight:600}
-  .bbadge.b-a{background:var(--t-accent);color:var(--t-accent-ink)}.bbadge.b-b{background:#5b9bd5;color:#0a1522}.bbadge.b-p{background:#b57fce;color:#1a0f22}.bbadge.b-g{background:#54b35f;color:#0a1a0e}.bbadge.b-m{background:#6b6f74;color:#12130f}
+  .bbadge.b-a{background:var(--t-accent);color:var(--t-accent-ink)}.bbadge.b-b{background:#5b9bd5;color:#0a1522}.bbadge.b-p{background:#b57fce;color:#1a0f22}.bbadge.b-g{background:#54b35f;color:#0a1a0e}.bbadge.b-m{background:#5c6066;color:#fff}
   .bc-open{margin-left:auto;font-family:var(--disp);text-transform:uppercase;letter-spacing:.06em;font-size:.7rem;color:var(--t-accent)}
   .bempty{color:var(--t-muted);text-align:center;padding:36px 0;font-style:italic}
   .bback{background:none;border:none;color:var(--t-accent);font-family:var(--disp);text-transform:uppercase;letter-spacing:.08em;font-size:.78rem;cursor:pointer;padding:8px 0;margin-bottom:12px}
@@ -378,8 +378,8 @@
   .calc-mini .calc-out .big{font-size:2.4rem}
   .ai-card .listen{margin-top:18px}
   @media(min-width:760px){.tiers{grid-template-columns:repeat(2,1fr);max-width:860px;margin-left:auto;margin-right:auto}.addon{grid-template-columns:1.6fr 1fr}}
-  .mbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(14,19,32,.96);backdrop-filter:blur(8px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .25s}
-  .mbar.show{transform:none}
+  .mbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(14,19,32,.96);backdrop-filter:blur(8px);border-top:1px solid var(--line);transform:translateY(110%);visibility:hidden;transition:transform .25s,visibility 0s .25s}
+  .mbar.show{transform:none;visibility:visible;transition:transform .25s,visibility 0s}
   .mbar a{flex:1;justify-content:center;font-size:.8rem;padding:.85em .6em}
   body.has-mbar footer{padding-bottom:96px}
   @media(min-width:760px){
@@ -511,7 +511,7 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
 .th-dirt .rx-job i{position:absolute;top:8px;right:8px;background:var(--hz);color:var(--blk);font-style:normal;font-weight:800;font-size:.62rem;letter-spacing:.1em;padding:.3em .5em;z-index:1}
 .th-dirt .rx-revs{display:grid;gap:12px}
 .th-dirt .rx-rev{background:#fff;border:1px solid var(--t-line);border-left:6px solid var(--hz);padding:18px}
-.th-dirt .rx-rev .st{color:#d99a00;letter-spacing:2px}
+.th-dirt .rx-rev .st{color:#9a6700;letter-spacing:2px}
 .th-dirt .rx-rev p{color:var(--blk);margin-top:4px}
 .th-dirt .rx-rev .who{font-size:.8rem;color:var(--t-muted);margin-top:8px;font-weight:600}
 .th-dirt .rx-cta{background:repeating-linear-gradient(-45deg,var(--blk) 0 22px,#26241f 22px 44px);color:#fff;text-align:center;padding:42px 20px}
@@ -585,7 +585,7 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
 /* ---------- 3. Crossroads Towing: night-shift dark, safety orange, call-first ---------- */
 .th-tow{--or:#ff6a00;--go:#22c55e}
 .th-tow .ct-live{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:10px 18px;background:#111317;border-bottom:1px solid #22252b;font-weight:600;font-size:.84rem;color:#dfe1e5}
-.th-tow .ct-live .dot{width:9px;height:9px;border-radius:50%;background:var(--go);display:inline-block;margin-right:7px;animation:pulse 2s infinite}
+.th-tow .ct-live .dot{width:9px;height:9px;border-radius:50%;background:var(--go);display:inline-block;margin-right:7px;animation:pulse 2s 2}
 .th-tow .ct-live a{color:var(--or);font-weight:700}
 .th-tow .ct-hero{position:relative;overflow:hidden;background:#07080a}
 .th-tow .ct-road{position:absolute;inset:0;width:100%;height:100%}
@@ -628,10 +628,10 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
 .th-tow .ct-rev p{color:#eceef1;margin-top:4px}
 .th-tow .ct-rev .who{color:#9a9ea6;font-size:.82rem;margin-top:8px}
 .th-tow .ct-sticky{position:sticky;bottom:0;z-index:4;background:rgba(7,8,10,.95);backdrop-filter:blur(6px);border-top:1px solid #22252b;padding:10px 14px;display:flex;gap:10px}
-.th-tow .ct-sticky a,.th-tow .ct-sticky span{flex:1;text-align:center;padding:13px 8px;border-radius:6px;font-family:'Saira Condensed',sans-serif;font-weight:800;font-size:1.08rem;text-transform:uppercase;letter-spacing:.04em;cursor:pointer}
+.th-tow .ct-sticky a,.th-tow .ct-sticky button{flex:1;text-align:center;padding:13px 8px;border-radius:6px;font-family:'Saira Condensed',sans-serif;font-weight:800;font-size:1.08rem;text-transform:uppercase;letter-spacing:.04em;cursor:pointer}
 .th-tow .ct-sticky a{background:var(--or);color:#140800}
-.th-tow .ct-sticky span{border:1px solid #3a3e45;color:#fff}
-.th-tow .ct-foot{text-align:center;color:#6f747c;font-size:.8rem;padding:22px 20px}
+.th-tow .ct-sticky button{background:none;border:1px solid #3a3e45;color:#fff}
+.th-tow .ct-foot{text-align:center;color:#8b9099;font-size:.8rem;padding:22px 20px}
 @media(min-width:760px){ .th-tow .ct-picks{grid-template-columns:repeat(3,1fr)} .th-tow .ct-revs{grid-template-columns:1fr 1fr} .th-tow .ct-sticky{display:none} }
 
 /* ---------- 4. Main Street Auto & Tire: clean modern retail, rounded, sentence case ---------- */
@@ -644,7 +644,7 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
 .th-auto .ma-pill{background:var(--bl2);color:var(--bl);font-family:'Outfit',sans-serif;font-weight:700;font-size:.88rem;padding:.6em 1em;border-radius:999px;white-space:nowrap}
 .th-auto .ma-hero .x-wrap{padding-top:28px;padding-bottom:34px;display:grid;gap:22px}
 .th-auto .ma-rate{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--t-line);border-radius:999px;padding:.4em .85em;font-family:'Outfit',sans-serif;font-weight:600;font-size:.82rem;color:var(--nv)}
-.th-auto .ma-rate b{color:#f5a524}
+.th-auto .ma-rate b{color:#9a6700}
 .th-auto .ma-h1{font-family:'Outfit',sans-serif;font-weight:800;font-size:clamp(2.3rem,10vw,3.7rem);line-height:1.02;color:var(--nv);letter-spacing:-.03em;margin-top:14px}
 .th-auto .ma-h1 span{color:var(--bl)}
 .th-auto .ma-lede{color:#4a5568;font-size:1.06rem;margin-top:12px;max-width:34ch}
@@ -688,7 +688,7 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
 .th-auto .ma-step p{color:var(--t-muted);font-size:.92rem}
 .th-auto .ma-revs{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;-webkit-overflow-scrolling:touch}
 .th-auto .ma-rev{flex:0 0 84%;scroll-snap-align:start;background:#fff;border-radius:16px;padding:18px;border:1px solid var(--t-line)}
-.th-auto .ma-rev .st{color:#f5a524;letter-spacing:2px}
+.th-auto .ma-rev .st{color:#9a6700;letter-spacing:2px}
 .th-auto .ma-rev p{color:var(--nv);margin-top:6px}
 .th-auto .ma-rev .who{display:flex;align-items:center;gap:8px;margin-top:12px;font-family:'Outfit',sans-serif;font-weight:600;font-size:.85rem;color:var(--t-muted)}
 .th-auto .ma-rev .who i{width:28px;height:28px;border-radius:50%;background:var(--bl);color:#fff;display:grid;place-items:center;font-style:normal;font-size:.74rem}
@@ -710,7 +710,7 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
 /* ---------- 5. Gibson County Heating & Air: warm white, navy, flame red and cool blue, rounded ---------- */
 .th-hvac{--heat:#c8321f;--cool:#1c6fb8;--nv:#14233b}
 .th-hvac .dview-cust{background:#f7f4ee}
-.th-hvac .gc-top{display:flex;justify-content:space-between;align-items:center;gap:6px 14px;flex-wrap:nowrap;white-space:nowrap;background:var(--nv);color:#c3cede;font-size:.8rem;font-weight:500;padding:9px 18px}
+.th-hvac .gc-top{display:flex;justify-content:space-between;align-items:center;gap:6px 14px;flex-wrap:wrap;background:var(--nv);color:#c3cede;font-size:.8rem;font-weight:500;padding:9px 18px}
 .th-hvac .gc-top a{color:#fff;font-weight:700;display:inline-flex;align-items:center;gap:6px}
 .th-hvac .gc-hero{background:linear-gradient(155deg,#14233b 0%,#1a3052 55%,#234572 100%);color:#fff;position:relative}
 .th-hvac .gc-hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:linear-gradient(90deg,var(--heat) 0 50%,var(--cool) 50% 100%)}
@@ -775,7 +775,7 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
 .th-hvac .gc-club-fine{color:var(--t-muted);font-size:.82rem;margin-top:10px;text-align:center}
 .th-hvac .gc-revs{display:grid;gap:12px;margin-top:16px}
 .th-hvac .gc-rev{background:#fff;border:1px solid var(--t-line);border-radius:14px;padding:18px}
-.th-hvac .gc-rev .st{color:#f5a524;letter-spacing:2px}
+.th-hvac .gc-rev .st{color:#9a6700;letter-spacing:2px}
 .th-hvac .gc-rev p{color:var(--nv);margin-top:6px;line-height:1.5}
 .th-hvac .gc-rev .who{color:var(--t-muted);font-size:.84rem;font-weight:600;margin-top:10px}
 .th-hvac .gc-cta{background:var(--heat);color:#fff;text-align:center;padding:38px 20px}
@@ -939,9 +939,9 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
   .th-dirt .rx-jb{border-top:2px solid var(--blk);padding:16px 0}
   .th-dirt .rx-jb:last-of-type{border-bottom:2px solid var(--blk)}
   .th-dirt .jb-t{font-family:'Archivo Black','Arial Black',sans-serif;text-transform:uppercase;font-size:1.02rem;letter-spacing:.01em;color:var(--blk)}
-  .th-dirt .jb-w{font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:#8a8478;margin:3px 0 6px}
+  .th-dirt .jb-w{font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:#5a564d;margin:3px 0 6px}
   .th-dirt .rx-jb p{margin:0;font-size:.95rem;line-height:1.5;color:#4a463e;max-width:62ch}
-  .th-dirt .rx-note{margin:18px 0 0;font-size:.82rem;color:#8a8478;font-style:italic}
+  .th-dirt .rx-note{margin:18px 0 0;font-size:.82rem;color:#5a564d;font-style:italic}
   @media(min-width:760px){.th-dirt .rx-jobs{grid-template-columns:1fr 1fr;column-gap:34px}}
   .ic-svg{width:1em;height:1em;display:inline-block;vertical-align:-.12em;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}
   .cap .ic,.why-item .n,.reach-row .ri{color:var(--amber)}
@@ -1075,6 +1075,20 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
 <style id="simplify-nov26">
 #ai .ai{grid-template-columns:minmax(0,1fr)}
 #ai .ai-how.ai-how-solo{background:none;border:0;padding:0;margin-top:22px}
+</style>
+<style id="a11y">
+/* real buttons keep the look they had as text */
+.th-dirt button.rx-btn{font-family:inherit}
+.th-meat button.tm-btn{border:0}
+.th-meat button.tm-btn.pine{border:2px solid var(--pine);background:none}
+.th-tow button.ct-alt{background:none;border:0;border-bottom:2px solid var(--or);font:inherit;font-weight:600;padding:0 0 2px}
+.th-auto button.ma-go{border:0}
+.th-auto .ma-book button.ma-go{width:100%}
+.rx-name,.rx-h2,.tm-name,.tm-h2{font-weight:400}
+/* focus ring that shows on light and dark */
+.th-light .demo-inner :focus-visible{outline:3px solid #fff;outline-offset:0;box-shadow:0 0 0 6px #1d4ed8}
+[tabindex="-1"]:focus{outline:none;box-shadow:none}
+footer .fmeta a,#pricing .pk-zero a,#pricing .pk-extra a,#pricing .pk-ai-note a{text-decoration:underline;text-underline-offset:3px}
 </style>
 </head>
 <body>
@@ -1402,8 +1416,8 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
         <form class="formcard" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" onsubmit="submitContact(event)">
           <input type="hidden" name="form-name" value="contact">
           <p class="hidden"><label>Leave this empty <input name="bot-field"></label></p>
-          <div class="field"><label for="c-name">Your name <span class="req">*</span></label><input type="text" id="c-name" name="name" placeholder="First and last"></div>
-          <div class="field"><label for="c-biz">Business name</label><input type="text" id="c-biz" name="business" placeholder="What's it called?"></div>
+          <div class="field"><label for="c-name">Your name <span class="req">*</span></label><input type="text" id="c-name" name="name" autocomplete="name" placeholder="First and last"></div>
+          <div class="field"><label for="c-biz">Business name</label><input type="text" id="c-biz" name="business" autocomplete="organization" placeholder="What's it called?"></div>
           <div class="field"><label for="c-trade">Your trade</label><select id="c-trade" name="trade"><option value="">Pick one…</option><option>HVAC</option><option>Plumbing</option><option>Electrical</option><option>Excavation &amp; Septic</option><option>Towing &amp; Auto</option><option>Roofing</option><option>Concrete</option><option>Lawn &amp; Tree</option><option>Meat Processing</option><option>Something else</option></select></div>
           <div class="field"><label for="c-need">What would you like? <span class="req">*</span></label>
             <select id="c-need" name="need"><option value="">Choose one…</option><option>Show me a free sample of my site first</option><option>Try the phone answering free for 14 days</option><option>Fix or improve my current website</option><option>Not sure yet, give me ideas</option></select>
@@ -1415,7 +1429,7 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
           </div>
           <div class="field"><label for="c-contact" id="c-contact-l">Your cell number <span class="req">*</span></label><input type="text" id="c-contact" name="contact" inputmode="tel" autocomplete="tel" placeholder="(812) 555-0123"></div>
           <div class="field"><label for="c-msg">Tell me about it</label><textarea id="c-msg" name="message" placeholder="What does your business do, and what's the headache you'd like to fix?"></textarea></div>
-          <div class="err" id="c-err"></div>
+          <div class="err" id="c-err" role="alert"></div>
           <button class="btn btn-amber" type="submit">Send my request</button>
         </form>
       </div>
@@ -1435,27 +1449,27 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
   </div>
 </footer>
 
-<div class="mbar" id="mbar" aria-label="Quick contact">
+<div class="mbar" id="mbar" role="group" aria-label="Quick contact">
   <a class="btn btn-amber" href="#pricing">Pick what you need</a>
   <a class="btn btn-ghost" href="tel:+18128183099">Hear it answer</a>
 </div>
 
 <!-- ============ DEMO OVERLAYS ============ -->
 
-<div class="demo-overlay hidden th-hvac th-light" id="demo-hvac" data-board="hvac" style="--t-bg:#f7f4ee;--t-panel:#ffffff;--t-accent:#c8321f;--t-accent-ink:#ffffff;--t-text:#14233b;--t-muted:#5d6b7e;--t-line:rgba(20,35,59,.13);--disp:'Rubik',system-ui,sans-serif;--body:'Rubik',system-ui,sans-serif">
+<div class="demo-overlay hidden th-hvac th-light" id="demo-hvac" role="dialog" aria-modal="true" aria-label="Heating and Air example" data-board="hvac" style="--t-bg:#f7f4ee;--t-panel:#ffffff;--t-accent:#c8321f;--t-accent-ink:#ffffff;--t-text:#14233b;--t-muted:#4b5768;--t-line:rgba(20,35,59,.13);--disp:'Rubik',system-ui,sans-serif;--body:'Rubik',system-ui,sans-serif">
   <div class="demo-bar"><span class="lab"><b>EXAMPLE</b> — Heating &amp; Air</span><div class="demo-toggle"><button class="on" data-dview="cust">Customer</button><button data-dview="owner">Owner</button></div><button class="close-btn" onclick="closeDemo()">✕ Close</button></div>
   <div class="demo-inner dview-cust">
     <div class="d-note">Sample business — this is the kind of site I'd build for a heating and air company.</div>
     <div class="gc-top"><span>Serving Gibson County, IN</span> <a href="tel:+18125550100"><svg class="ic-svg" aria-hidden="true"><use href="#i-phone"/></svg> (812) 555-0100</a></div>
     <div class="gc-hero"><div class="x-wrap">
       <div class="gc-brand"><span class="gc-mark" aria-hidden="true">GC</span> <span class="gc-nm">Gibson County Heating &amp; Air <small>Repair &middot; Installs &middot; Tune-ups</small></span></div>
-      <div class="gc-h1"><span class="h">No heat</span> at 10 PM or <span class="c">AC out</span> in July?</div>
+      <h2 class="gc-h1"><span class="h">No heat</span> at 10 PM or <span class="c">AC out</span> in July?</h2>
       <p class="gc-lede">Local, honest HVAC repair and installs, with fast dispatch across Princeton, Fort Branch &amp; Oakland City.</p>
       <div class="gc-ctas"><button type="button" class="gc-btn hot" data-hv="scroll">Request service now</button> <a class="gc-btn line" href="tel:+18125550100">Call (812) 555-0100</a></div>
       <div class="gc-trust"><span>24/7 emergency line</span> <span>Upfront pricing</span> <span>Licensed &amp; insured</span></div>
     </div></div>
     <div class="x-sec"><div class="x-wrap">
-      <div class="gc-h2">What's going on?</div>
+      <h3 class="gc-h2">What's going on?</h3>
       <div class="gc-h2s">Tap one and we'll start your request. Emergencies jump the line.</div>
       <div class="gc-picks">
         <button type="button" class="gc-pick emg" data-hv="pick" data-v="No heat"><span class="ic"><svg class="ic-svg" aria-hidden="true"><use href="#i-flame"/></svg></span> No heat <small>Furnace or heat pump down</small></button>
@@ -1474,14 +1488,14 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
             <div class="d-frow full"><label for="f-hvac-svc">What's wrong?</label><select id="f-hvac-svc"><option>No heat</option><option>Gas smell</option><option>AC out</option><option>Not keeping up</option><option>Strange noise or smell</option><option>Seasonal tune-up</option><option>New system quote</option></select></div>
             <div class="d-frow full"><label for="f-hvac-urg">How soon?</label><select id="f-hvac-urg"><option>Emergency – need someone now</option><option>Today</option><option>This week</option><option>Just planning</option></select></div>
             <div class="d-frow full"><label for="f-hvac-det">Details</label><textarea id="f-hvac-det" placeholder="What's it doing? How old is the system?"></textarea></div>
-            <div class="d-ferr" id="f-hvac-err"></div>
+            <div class="d-ferr" role="alert" id="f-hvac-err"></div>
             <button type="button" class="d-btn solid" data-hv="send">Send my request</button>
           </div>
         </div>
       </div>
     </div></div>
     <div class="x-sec" style="padding-top:0"><div class="x-wrap">
-      <div class="gc-h2">What we do</div>
+      <h3 class="gc-h2">What we do</h3>
       <div class="gc-h2s">Heating and cooling, repaired right or replaced honestly.</div>
       <div class="gc-svcs">
         <div class="gc-svc"><span class="ic"><svg class="ic-svg" aria-hidden="true"><use href="#i-flame"/></svg></span><div><h4>Furnace &amp; heat pump repair</h4><p>No-heat calls, short cycling, ignitor and blower trouble.</p></div></div>
@@ -1509,7 +1523,7 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
               <div class="d-frow full"><label for="f-club-name">Name</label><input id="f-club-name" type="text" placeholder="Your name" autocomplete="name"></div>
               <div class="d-frow full"><label for="f-club-phone">Phone</label><input id="f-club-phone" type="tel" placeholder="(812) 555-0123" autocomplete="tel"></div>
               <div class="d-frow full"><label for="f-club-sys">Your system</label><select id="f-club-sys"><option>Furnace + AC</option><option>Heat pump</option><option>Boiler</option><option>Not sure</option></select></div>
-              <div class="d-ferr" id="f-club-err"></div>
+              <div class="d-ferr" role="alert" id="f-club-err"></div>
               <button type="button" class="d-btn solid" data-hv="club">Join the Comfort Club</button>
             </div>
             <p class="gc-club-fine">No card needed here. We'll call to set up your plan and book your first tune-up.</p>
@@ -1518,10 +1532,10 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
       </div>
     </div></div>
     <div class="x-sec" style="padding-top:0"><div class="x-wrap">
-      <div class="gc-h2">What neighbors say</div>
+      <h3 class="gc-h2">What neighbors say</h3>
       <div class="gc-revs">
-        <div class="gc-rev"><div class="st">★★★★★</div><p>"Furnace quit on the coldest night of the year. They had a tech at the door in under an hour and the heat back on by midnight."</p><div class="who">Google review</div></div>
-        <div class="gc-rev"><div class="st">★★★★★</div><p>"Told us the AC could be fixed instead of replaced. We joined the Comfort Club the same day."</p><div class="who">Google review</div></div>
+        <div class="gc-rev"><div class="st" role="img" aria-label="5 out of 5 stars">★★★★★</div><p>"Furnace quit on the coldest night of the year. They had a tech at the door in under an hour and the heat back on by midnight."</p><div class="who">Google review</div></div>
+        <div class="gc-rev"><div class="st" role="img" aria-label="5 out of 5 stars">★★★★★</div><p>"Told us the AC could be fixed instead of replaced. We joined the Comfort Club the same day."</p><div class="who">Google review</div></div>
       </div>
     </div></div>
     <div class="gc-cta"><h3>No heat tonight?</h3><p>The emergency line is answered around the clock.</p><a class="gc-btn" href="tel:+18125550100">Call (812) 555-0100</a></div>
@@ -1558,7 +1572,7 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
   </div>
 </div>
 
-<div class="demo-overlay hidden th-dirt th-light" id="demo-dirt" data-board="dirt" style="--t-bg:#f3eee3;--t-panel:#ffffff;--t-accent:#1b1a17;--t-accent-ink:#ffc21c;--t-text:#1b1a17;--t-muted:#6b665c;--t-line:rgba(27,26,23,.14);--disp:'Archivo','Arial',sans-serif;--body:'Archivo','Arial',sans-serif">
+<div class="demo-overlay hidden th-dirt th-light" id="demo-dirt" role="dialog" aria-modal="true" aria-label="Excavation and Septic example" data-board="dirt" style="--t-bg:#f3eee3;--t-panel:#ffffff;--t-accent:#1b1a17;--t-accent-ink:#ffc21c;--t-text:#1b1a17;--t-muted:#5a564d;--t-line:rgba(27,26,23,.14);--disp:'Archivo','Arial',sans-serif;--body:'Archivo','Arial',sans-serif">
   <div class="demo-bar"><span class="lab"><b>EXAMPLE</b> — Excavation &amp; Septic</span><div class="demo-toggle"><button class="on" data-dview="cust">Customer</button><button data-dview="owner">Owner</button></div><button class="close-btn" onclick="closeDemo()">✕ Close</button></div>
   <div class="demo-inner dview-cust">
     <div class="d-note">Sample business — this is the kind of site I'd build for a trades company.</div>
@@ -1566,15 +1580,15 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
     <div class="rx-hero"><div class="x-wrap">
       <div>
         <span class="rx-kicker">Family crew since 2004</span>
-        <div class="rx-name">Ridgeline<small>Excavating &amp; Septic</small></div>
+        <h2 class="rx-name">Ridgeline<small>Excavating &amp; Septic</small></h2>
         <p class="rx-lede">Septic, excavation and site work, done right by a local crew that shows up fast.</p>
-        <div class="rx-ctas"><span class="rx-btn blk" onclick="scrollToForm('dirt')">Get a free quote</span><a class="rx-btn out" href="tel:+18125550100">Call now</a></div>
+        <div class="rx-ctas"><button type="button" class="rx-btn blk" onclick="scrollToForm('dirt')">Get a free quote</button><a class="rx-btn out" href="tel:+18125550100">Call now</a></div>
       </div>
       <div class="rx-art"><div class="rx-spec"><div class="rs-h">What we run</div><ul class="rs-l"><li>Mini excavator &amp; backhoe</li><li>Skid steer with grapple</li><li>Tandem dump truck</li><li>Vac truck for septic</li></ul><div class="rs-h">A typical septic swap</div><p class="rs-p">Tank out, field lines in, backfilled and seeded. One day on most lots.</p><div class="rs-h">What you get up front</div><p class="rs-p">A flat price in writing before anything gets dug. No hourly surprises.</p></div></div>
     </div></div>
     <div class="rx-stripe"></div>
     <div class="rx-stats"><div><b>24 hr</b><span>Septic line</span></div><div><b>Free</b><span>Quotes</span></div><div><b>5.0★</b><span>On Google</span></div></div>
-    <div class="x-sec"><div class="x-wrap"><div class="rx-h2"><span>What we do</span></div>
+    <div class="x-sec"><div class="x-wrap"><h3 class="rx-h2"><span>What we do</span></h3>
       <div class="rx-list">
         <div class="rx-item"><div class="n">01</div><div><h4>Septic pumping</h4><p>Full pump-outs, fast turnaround when it's backing up.</p></div></div>
         <div class="rx-item"><div class="n">02</div><div><h4>Excavating</h4><p>Digging, trenching and grading for any project.</p></div></div>
@@ -1584,27 +1598,27 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
         <div class="rx-item"><div class="n">06</div><div><h4>Site prep</h4><p>Building pads and lot clearing, ready to go.</p></div></div>
       </div>
     </div></div>
-    <div class="rx-quote x-sec"><div class="x-wrap"><div class="rx-h2"><span>Free quote</span></div><p class="rx-sub">Tell us about the job. We call back the same day.</p>
+    <div class="rx-quote x-sec"><div class="x-wrap"><h3 class="rx-h2"><span>Free quote</span></h3><p class="rx-sub">Tell us about the job. We call back the same day.</p>
       <div id="f-dirt-wrap">
         <div class="d-form">
-          <div class="d-frow"><label>Name</label><input id="f-dirt-name" type="text" placeholder="Your name"></div>
-          <div class="d-frow"><label>Phone</label><input id="f-dirt-phone" type="tel" placeholder="(812) 555-0123"></div>
-          <div class="d-frow"><label>Location</label><input id="f-dirt-loc" type="text" placeholder="Town / area"></div>
-          <div class="d-frow"><label>Service needed</label><select id="f-dirt-svc"><option>Septic pumping</option><option>Excavating</option><option>Land clearing</option><option>Driveway / gravel</option><option>Hauling</option><option>Site prep</option></select></div>
-          <div class="d-frow full"><label>How soon?</label><select id="f-dirt-urg"><option>Emergency – ASAP</option><option>This week</option><option>This month</option><option>Just planning</option></select></div>
-          <div class="d-frow full"><label>Details</label><textarea id="f-dirt-det" placeholder="Tell us about the job"></textarea></div>
-          <div class="d-ferr" id="f-dirt-err"></div>
+          <div class="d-frow"><label for="f-dirt-name">Name</label><input id="f-dirt-name" type="text" autocomplete="name" placeholder="Your name"></div>
+          <div class="d-frow"><label for="f-dirt-phone">Phone</label><input id="f-dirt-phone" type="tel" autocomplete="tel" placeholder="(812) 555-0123"></div>
+          <div class="d-frow"><label for="f-dirt-loc">Location</label><input id="f-dirt-loc" type="text" placeholder="Town / area"></div>
+          <div class="d-frow"><label for="f-dirt-svc">Service needed</label><select id="f-dirt-svc"><option>Septic pumping</option><option>Excavating</option><option>Land clearing</option><option>Driveway / gravel</option><option>Hauling</option><option>Site prep</option></select></div>
+          <div class="d-frow full"><label for="f-dirt-urg">How soon?</label><select id="f-dirt-urg"><option>Emergency – ASAP</option><option>This week</option><option>This month</option><option>Just planning</option></select></div>
+          <div class="d-frow full"><label for="f-dirt-det">Details</label><textarea id="f-dirt-det" placeholder="Tell us about the job"></textarea></div>
+          <div class="d-ferr" role="alert" id="f-dirt-err"></div>
           <button class="d-btn solid" onclick="sampleSubmit('dirt')">Request my quote</button>
         </div>
       </div>
     </div></div>
-    <div class="x-sec"><div class="x-wrap"><div class="rx-h2"><span>Recent jobs</span></div>
+    <div class="x-sec"><div class="x-wrap"><h3 class="rx-h2"><span>Recent jobs</span></h3>
       <div class="rx-jobs"><div class="rx-jb"><div class="jb-t">Septic system replaced</div><div class="jb-w">Petersburg &middot; 1 day</div><p>Old tank pulled, new tank and field lines set, backfilled and seeded before we left.</p></div><div class="rx-jb"><div class="jb-t">Gravel drive, 320 ft</div><div class="jb-w">Winslow &middot; 2 days</div><p>Stripped, stoned, crowned for drainage and rolled. Still flat three winters on.</p></div><div class="rx-jb"><div class="jb-t">Two acres cleared</div><div class="jb-w">Algiers &middot; 3 days</div><p>Brush and scrub timber mulched, stumps ground out, burn piles hauled off.</p></div><div class="rx-jb"><div class="jb-t">Building pad</div><div class="jb-w">Pike County &middot; 1 day</div><p>Cut, filled and compacted to grade, ready for the concrete crew the next morning.</p></div></div><p class="rx-note">On your site this is where your own job photos go &mdash; a few off your phone is plenty.</p>
     </div></div>
-    <div class="x-sec" style="padding-top:0"><div class="x-wrap"><div class="rx-h2"><span>What folks say</span></div>
+    <div class="x-sec" style="padding-top:0"><div class="x-wrap"><h3 class="rx-h2"><span>What folks say</span></h3>
       <div class="rx-revs">
-        <div class="rx-rev"><div class="st">★★★★★</div><p>"Septic was backing up with family coming. They had someone out within hours and got it flowing again."</p><div class="who">Google review</div></div>
-        <div class="rx-rev"><div class="st">★★★★★</div><p>"Cleared two acres and put in a gravel drive. Fair price and done when they said."</p><div class="who">Google review</div></div>
+        <div class="rx-rev"><div class="st" role="img" aria-label="5 out of 5 stars">★★★★★</div><p>"Septic was backing up with family coming. They had someone out within hours and got it flowing again."</p><div class="who">Google review</div></div>
+        <div class="rx-rev"><div class="st" role="img" aria-label="5 out of 5 stars">★★★★★</div><p>"Cleared two acres and put in a gravel drive. Fair price and done when they said."</p><div class="who">Google review</div></div>
       </div>
     </div></div>
     <div class="rx-cta"><h3>Septic backing up?</h3><p>We come out fast. Call or send a quote request.</p><a class="rx-btn blk" href="tel:+18125550100">Call (812) 555-0100</a></div>
@@ -1613,21 +1627,21 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
   <div class="demo-inner dview-owner hidden"><div class="board-mount" id="mount-dirt"></div></div>
 </div>
 
-<div class="demo-overlay hidden th-meat th-light" id="demo-meat" data-board="meat" style="--t-bg:#efe4cf;--t-panel:#fbf6ec;--t-accent:#7a1f1a;--t-accent-ink:#fbf6ec;--t-text:#2a1d14;--t-muted:#6e5b4a;--t-line:rgba(42,29,20,.18);--disp:'Lora',Georgia,serif;--body:'Lora',Georgia,serif">
+<div class="demo-overlay hidden th-meat th-light" id="demo-meat" role="dialog" aria-modal="true" aria-label="Meat Processing example" data-board="meat" style="--t-bg:#efe4cf;--t-panel:#fbf6ec;--t-accent:#7a1f1a;--t-accent-ink:#fbf6ec;--t-text:#2a1d14;--t-muted:#5a4a3b;--t-line:rgba(42,29,20,.18);--disp:'Lora',Georgia,serif;--body:'Lora',Georgia,serif">
   <div class="demo-bar"><span class="lab"><b>EXAMPLE</b> — Meat Processing</span><div class="demo-toggle"><button class="on" data-dview="cust">Customer</button><button data-dview="owner">Owner</button></div><button class="close-btn" onclick="closeDemo()">✕ Close</button></div>
   <div class="demo-inner dview-cust">
     <div class="d-note">Sample business — this is the kind of site I'd build for a meat processor or butcher.</div>
     <div class="tm-hero">
       <svg class="tm-badge" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="tmArc" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs><circle cx="100" cy="100" r="97" fill="#7a1f1a"/><circle cx="100" cy="100" r="89" fill="none" stroke="#fbf6ec" stroke-width="1.5"/><circle cx="100" cy="100" r="58" fill="#fbf6ec"/><text font-family="Lora,Georgia,serif" font-weight="700" font-size="13" letter-spacing="2.6" fill="#fbf6ec"><textPath href="#tmArc">TIMBER RIDGE MEAT CO. ✦ SOUTHERN INDIANA ✦</textPath></text><text x="100" y="104" text-anchor="middle" font-family="'Alfa Slab One',Georgia,serif" font-size="38" fill="#7a1f1a">TR</text><text x="100" y="128" text-anchor="middle" font-family="Lora,Georgia,serif" font-style="italic" font-size="13" fill="#2f4a32">est. 1987</text></svg>
-      <div class="tm-name">Timber Ridge<br>Meat Co.</div>
+      <h2 class="tm-name">Timber Ridge<br>Meat Co.</h2>
       <div class="tm-script">Custom processing, done the old way</div>
       <div class="tm-orn">Deer · Hog · Beef</div>
       <p class="tm-lede">Reserve a hog or beef share, or check in your deer online before you pull up.</p>
-      <div class="tm-ctas"><span class="tm-btn ox" onclick="pickAndScroll('meat','f-meat-type','Hog/Beef share')">Reserve a share</span><span class="tm-btn pine" onclick="pickAndScroll('meat','f-meat-type','Deer drop-off')">Deer check-in</span></div>
+      <div class="tm-ctas"><button type="button" class="tm-btn ox" onclick="pickAndScroll('meat','f-meat-type','Hog/Beef share')">Reserve a share</button><button type="button" class="tm-btn pine" onclick="pickAndScroll('meat','f-meat-type','Deer drop-off')">Deer check-in</button></div>
     </div>
     <div class="tm-ribbon">Now booking deer season. Check in online and skip the clipboard.</div>
     <div class="x-sec"><div class="x-wrap">
-      <div class="tm-h2">The cut sheet</div><div class="tm-h2s">What we process, and how we wrap it</div>
+      <h3 class="tm-h2">The cut sheet</h3><div class="tm-h2s">What we process, and how we wrap it</div>
       <div class="tm-board"><h3>✦ ON THE BLOCK ✦</h3>
         <div class="tm-row"><b>Whole deer</b><i></i><span>your cuts, wrapped</span></div>
         <div class="tm-row"><b>Half hog</b><i></i><span>chops · bacon · sausage</span></div>
@@ -1637,21 +1651,21 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
       </div>
     </div></div>
     <div class="x-sec" style="padding-top:0"><div class="x-wrap">
-      <div class="tm-h2">Place an order</div><div class="tm-h2s">We text you the minute it's ready</div>
+      <h3 class="tm-h2">Place an order</h3><div class="tm-h2s">We text you the minute it's ready</div>
       <div class="tm-ticket"><div class="tno"><span>Order ticket</span><span>No. 319</span></div>
       <div id="f-meat-wrap">
         <div class="d-form">
-          <div class="d-frow"><label>Name</label><input id="f-meat-name" type="text" placeholder="Your name"></div>
-          <div class="d-frow"><label>Phone</label><input id="f-meat-phone" type="tel" placeholder="(812) 555-0123"></div>
-          <div class="d-frow full"><label>Order type</label><select id="f-meat-type"><option>Hog/Beef share</option><option>Deer drop-off</option></select></div>
-          <div class="d-frow full"><label>Details</label><textarea id="f-meat-det" placeholder="Half hog, the cuts you want, or your deer processing details"></textarea></div>
-          <div class="d-ferr" id="f-meat-err"></div>
+          <div class="d-frow"><label for="f-meat-name">Name</label><input id="f-meat-name" type="text" autocomplete="name" placeholder="Your name"></div>
+          <div class="d-frow"><label for="f-meat-phone">Phone</label><input id="f-meat-phone" type="tel" autocomplete="tel" placeholder="(812) 555-0123"></div>
+          <div class="d-frow full"><label for="f-meat-type">Order type</label><select id="f-meat-type"><option>Hog/Beef share</option><option>Deer drop-off</option></select></div>
+          <div class="d-frow full"><label for="f-meat-det">Details</label><textarea id="f-meat-det" placeholder="Half hog, the cuts you want, or your deer processing details"></textarea></div>
+          <div class="d-ferr" role="alert" id="f-meat-err"></div>
           <button class="d-btn solid" onclick="sampleSubmit('meat')">Submit order</button>
         </div>
       </div></div>
     </div></div>
     <div class="x-sec" style="padding-top:0"><div class="x-wrap">
-      <div class="tm-h2">From the smokehouse</div><div class="tm-h2s">A few things we're proud of</div>
+      <h3 class="tm-h2">From the smokehouse</h3><div class="tm-h2s">A few things we're proud of</div>
       <div class="tm-gal">
         <div class="tm-ph"><div class="p1"><svg class="ic-svg" aria-hidden="true"><use href="#i-package"/></svg></div><span>Custom cuts</span></div>
         <div class="tm-ph"><div class="p2"><svg class="ic-svg" aria-hidden="true"><use href="#i-package"/></svg></div><span>Fresh sausage</span></div>
@@ -1660,19 +1674,19 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
       </div>
     </div></div>
     <div class="x-sec" style="padding-top:0"><div class="x-wrap">
-      <div class="tm-h2">Kind words</div><div class="tm-h2s">From folks with full freezers</div>
+      <h3 class="tm-h2">Kind words</h3><div class="tm-h2s">From folks with full freezers</div>
       <div class="tm-revs">
         <div class="tm-rev"><p>Ordered a half hog online in two minutes and got a text when it was ready. So much easier.</p><div class="who">— A regular</div></div>
         <div class="tm-rev"><p>Best deer processing around. The summer sausage is unreal.</p><div class="who">— A deer hunter</div></div>
       </div>
     </div></div>
-    <div class="tm-cta"><h3>Fill the freezer</h3><p>Shares go fast in the fall.</p><span class="tm-btn" onclick="pickAndScroll('meat','f-meat-type','Hog/Beef share')">Reserve your share</span></div>
+    <div class="tm-cta"><h3>Fill the freezer</h3><p>Shares go fast in the fall.</p><button type="button" class="tm-btn" onclick="pickAndScroll('meat','f-meat-type','Hog/Beef share')">Reserve your share</button></div>
     <div class="tm-foot">Questions? <a href="tel:+18125550100">Call the shop</a><br>Timber Ridge Meat Co. (sample) · Built by CM Digital</div>
   </div>
   <div class="demo-inner dview-owner hidden"><div class="board-mount" id="mount-meat"></div></div>
 </div>
 
-<div class="demo-overlay hidden th-tow" id="demo-tow" data-board="tow" style="--t-bg:#0b0c0e;--t-panel:#16181c;--t-accent:#ff6a00;--t-accent-ink:#140800;--t-text:#f4f4f2;--t-muted:#9a9ea6;--t-line:rgba(255,106,0,.25);--disp:'Saira Condensed','Arial Narrow',sans-serif;--body:'Barlow',system-ui,sans-serif">
+<div class="demo-overlay hidden th-tow" id="demo-tow" role="dialog" aria-modal="true" aria-label="Towing and Repair example" data-board="tow" style="--t-bg:#0b0c0e;--t-panel:#16181c;--t-accent:#ff6a00;--t-accent-ink:#140800;--t-text:#f4f4f2;--t-muted:#9a9ea6;--t-line:rgba(255,106,0,.25);--disp:'Saira Condensed','Arial Narrow',sans-serif;--body:'Barlow',system-ui,sans-serif">
   <div class="demo-bar"><span class="lab"><b>EXAMPLE</b> — Towing &amp; Repair</span><div class="demo-toggle"><button class="on" data-dview="cust">Customer</button><button data-dview="owner">Owner</button></div><button class="close-btn" onclick="closeDemo()">✕ Close</button></div>
   <div class="demo-inner dview-cust">
     <div class="d-note">Sample business — this is the kind of site I'd build for a towing company or repair shop.</div>
@@ -1681,15 +1695,15 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
       <svg class="ct-road" viewBox="0 0 400 460" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><radialGradient id="ctGlow" cx="72%" cy="62%" r="55%"><stop offset="0" stop-color="#ff6a00" stop-opacity=".42"/><stop offset="1" stop-color="#ff6a00" stop-opacity="0"/></radialGradient><linearGradient id="ctSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#07080a"/><stop offset=".55" stop-color="#121624"/><stop offset="1" stop-color="#07080a"/></linearGradient><linearGradient id="ctFade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#07080a" stop-opacity=".88"/><stop offset=".65" stop-color="#07080a" stop-opacity=".35"/><stop offset="1" stop-color="#07080a" stop-opacity="0"/></linearGradient></defs><rect width="400" height="460" fill="url(#ctSky)"/><path d="M262 270 L306 270 L400 460 L120 460Z" fill="#16181d"/><path d="M262 270 L120 460 M306 270 L400 460" stroke="#2c303a" stroke-width="2"/><g fill="#ffcf33" opacity=".75"><path d="M283 274 h2 l1 10 h-4z"/><path d="M281.5 296 h5 l2 20 h-9z"/><path d="M279 334 h10 l3 36 h-16z"/><path d="M275.5 392 h17 l5 68 h-27z"/></g><rect width="400" height="460" fill="url(#ctGlow)"/><rect x="274" y="276" width="20" height="4" rx="1" fill="#ff6a00"/><circle cx="276" cy="290" r="4.5" fill="#fff6dc"/><circle cx="292" cy="290" r="4.5" fill="#fff6dc"/><rect width="400" height="460" fill="url(#ctFade)"/></svg>
       <div class="x-wrap">
         <span class="ct-badge">24/7 · Serving the Tristate</span>
-        <div class="ct-h1">Stuck?<br><span>We're rolling.</span></div>
+        <h2 class="ct-h1">Stuck?<br><span>We're rolling.</span></h2>
         <p class="ct-lede">Broke down at 2am? We roll any hour. Full repair shop and DOT inspections during the week.</p>
         <a class="ct-call" href="tel:+18125550100"><span><svg class="ic-svg" aria-hidden="true"><use href="#i-phone"/></svg></span><span>Call 24/7<small>(812) 555-0100</small></span></a>
-        <span class="ct-alt" onclick="scrollToForm('tow')">Or request a tow online ›</span>
+        <button type="button" class="ct-alt" onclick="scrollToForm('tow')">Or request a tow online ›</button>
         <div class="ct-eta"><div><b>~30 min</b>Typical arrival</div><div><b>24/7</b>Every day</div><div><b>ETA text</b>Sent to your phone</div></div>
       </div>
     </div>
     <div class="x-sec"><div class="x-wrap">
-      <div class="ct-h2">What <span>happened?</span></div><div class="ct-h2s">Tap one and we'll fill in the rest.</div>
+      <h3 class="ct-h2">What <span>happened?</span></h3><div class="ct-h2s">Tap one and we'll fill in the rest.</div>
       <div class="ct-picks">
         <button class="ct-pick emg" onclick="pickAndScroll('tow','f-tow-svc','Tow — won')"><span class="ic"><svg class="ic-svg" aria-hidden="true"><use href="#i-truck"/></svg></span>Won't start</button>
         <button class="ct-pick emg" onclick="pickAndScroll('tow','f-tow-svc','Tow — accident')"><span class="ic"><svg class="ic-svg" aria-hidden="true"><use href="#i-alert"/></svg></span>Accident</button>
@@ -1701,38 +1715,38 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
       <div class="ct-form">
       <div id="f-tow-wrap">
         <div class="d-form">
-          <div class="d-frow"><label>Name</label><input id="f-tow-name" type="text" placeholder="Your name"></div>
-          <div class="d-frow"><label>Phone</label><input id="f-tow-phone" type="tel" placeholder="(812) 555-0123"></div>
-          <div class="d-frow"><label>What do you need?</label><select id="f-tow-svc"><option>Tow — won't run</option><option>Tow — accident</option><option>Winch-out / recovery</option><option>Jump start</option><option>Lockout</option><option>Flat tire</option><option>Repair appointment</option><option>DOT inspection</option></select></div>
-          <div class="d-frow"><label>Where are you?</label><input id="f-tow-loc" type="text" placeholder="Road, mile marker or town"></div>
-          <div class="d-frow"><label>Vehicle</label><input id="f-tow-veh" type="text" placeholder="Year / make / model"></div>
-          <div class="d-frow"><label>How urgent?</label><select id="f-tow-urg"><option>Emergency — roadside now</option><option>Today</option><option>This week</option><option>Just getting a price</option></select></div>
-          <div class="d-frow full"><label>Details</label><textarea id="f-tow-det" placeholder="Is it drivable? In a ditch? Low clearance?"></textarea></div>
-          <div class="d-ferr" id="f-tow-err"></div>
+          <div class="d-frow"><label for="f-tow-name">Name</label><input id="f-tow-name" type="text" autocomplete="name" placeholder="Your name"></div>
+          <div class="d-frow"><label for="f-tow-phone">Phone</label><input id="f-tow-phone" type="tel" autocomplete="tel" placeholder="(812) 555-0123"></div>
+          <div class="d-frow"><label for="f-tow-svc">What do you need?</label><select id="f-tow-svc"><option>Tow — won't run</option><option>Tow — accident</option><option>Winch-out / recovery</option><option>Jump start</option><option>Lockout</option><option>Flat tire</option><option>Repair appointment</option><option>DOT inspection</option></select></div>
+          <div class="d-frow"><label for="f-tow-loc">Where are you?</label><input id="f-tow-loc" type="text" placeholder="Road, mile marker or town"></div>
+          <div class="d-frow"><label for="f-tow-veh">Vehicle</label><input id="f-tow-veh" type="text" placeholder="Year / make / model"></div>
+          <div class="d-frow"><label for="f-tow-urg">How urgent?</label><select id="f-tow-urg"><option>Emergency — roadside now</option><option>Today</option><option>This week</option><option>Just getting a price</option></select></div>
+          <div class="d-frow full"><label for="f-tow-det">Details</label><textarea id="f-tow-det" placeholder="Is it drivable? In a ditch? Low clearance?"></textarea></div>
+          <div class="d-ferr" role="alert" id="f-tow-err"></div>
           <button class="d-btn solid" onclick="sampleSubmit('tow')">Send it</button>
         </div>
       </div></div>
     </div></div>
     <div class="x-sec" style="padding-top:0"><div class="x-wrap">
-      <div class="ct-h2">In the <span>shop</span></div><div class="ct-h2s">Monday through Friday</div>
+      <h3 class="ct-h2">In the <span>shop</span></h3><div class="ct-h2s">Monday through Friday</div>
       <div class="ct-srow"><span class="ic"><svg class="ic-svg" aria-hidden="true"><use href="#i-wrench"/></svg></span><div><h4>Auto repair</h4><p>Brakes, diagnostics and everything in between.</p></div></div>
       <div class="ct-srow"><span class="ic"><svg class="ic-svg" aria-hidden="true"><use href="#i-clipboard"/></svg></span><div><h4>DOT inspections</h4><p>Annual inspections for trucks and trailers.</p></div></div>
       <div class="ct-srow"><span class="ic"><svg class="ic-svg" aria-hidden="true"><use href="#i-flag"/></svg></span><div><h4>Classic &amp; engine work</h4><p>Restorations and major engine swaps.</p></div></div>
       <div class="ct-srow"><span class="ic"><svg class="ic-svg" aria-hidden="true"><use href="#i-truck"/></svg></span><div><h4>Farm &amp; equipment hauls</h4><p>Tractors, trailers and heavy equipment moved.</p></div></div>
     </div></div>
     <div class="x-sec" style="padding-top:0"><div class="x-wrap">
-      <div class="ct-h2">Where we <span>roll</span></div><div class="ct-h2s">Highways, back roads and driveways across the Tristate</div>
+      <h3 class="ct-h2">Where we <span>roll</span></h3><div class="ct-h2s">Highways, back roads and driveways across the Tristate</div>
       <div class="ct-area"><span class="hq">Petersburg</span><span>Jasper</span><span>Washington</span><span>Princeton</span><span>Boonville</span><span>Evansville</span><span>I-69 corridor</span><span>SR 57</span></div>
     </div></div>
     <div class="x-sec" style="padding-top:0"><div class="x-wrap">
-      <div class="ct-h2">What folks <span>say</span></div>
+      <h3 class="ct-h2">What folks <span>say</span></h3>
       <div class="ct-revs" style="margin-top:16px">
-        <div class="ct-rev"><div class="st">★★★★★</div><p>"Hooked and out of the ditch in under an hour, middle of the night. Fair price."</p><div class="who">Google review</div></div>
-        <div class="ct-rev"><div class="st">★★★★★</div><p>"Texted me an ETA so I wasn't sitting there wondering. Nobody else does that."</p><div class="who">Google review</div></div>
+        <div class="ct-rev"><div class="st" role="img" aria-label="5 out of 5 stars">★★★★★</div><p>"Hooked and out of the ditch in under an hour, middle of the night. Fair price."</p><div class="who">Google review</div></div>
+        <div class="ct-rev"><div class="st" role="img" aria-label="5 out of 5 stars">★★★★★</div><p>"Texted me an ETA so I wasn't sitting there wondering. Nobody else does that."</p><div class="who">Google review</div></div>
       </div>
     </div></div>
     <div class="ct-foot">Crossroads Towing &amp; Auto (sample) · Built by CM Digital</div>
-    <div class="ct-sticky"><a href="tel:+18125550100"><svg class="ic-svg" aria-hidden="true"><use href="#i-phone"/></svg> Call now</a><span onclick="scrollToForm('tow')">Request a tow</span></div>
+    <div class="ct-sticky"><a href="tel:+18125550100"><svg class="ic-svg" aria-hidden="true"><use href="#i-phone"/></svg> Call now</a><button type="button" onclick="scrollToForm('tow')">Request a tow</button></div>
   </div>
   <div class="demo-inner dview-owner hidden">
     <div class="d-note"><b>Running behind this site:</b> missed-call text-back on the tow line · automatic ETA text when a job is dispatched · review request texted after Complete · DOT inspection reminders a month before they're due · every job logged by vehicle so you can pull a customer's history.</div>
@@ -1740,7 +1754,7 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
   </div>
 </div>
 
-<div class="demo-overlay hidden th-auto th-light" id="demo-auto" data-board="auto" style="--t-bg:#f6f8fb;--t-panel:#ffffff;--t-accent:#1f5fd6;--t-accent-ink:#ffffff;--t-text:#0f1a2b;--t-muted:#5b6678;--t-line:rgba(15,26,43,.12);--disp:'Outfit',system-ui,sans-serif;--body:'Outfit',system-ui,sans-serif">
+<div class="demo-overlay hidden th-auto th-light" id="demo-auto" role="dialog" aria-modal="true" aria-label="Auto and Tire example" data-board="auto" style="--t-bg:#f6f8fb;--t-panel:#ffffff;--t-accent:#1f5fd6;--t-accent-ink:#ffffff;--t-text:#0f1a2b;--t-muted:#5b6678;--t-line:rgba(15,26,43,.12);--disp:'Outfit',system-ui,sans-serif;--body:'Outfit',system-ui,sans-serif">
   <div class="demo-bar"><span class="lab"><b>EXAMPLE</b> — Auto &amp; Tire</span><div class="demo-toggle"><button class="on" data-dview="cust">Customer</button><button data-dview="owner">Owner</button></div><button class="close-btn" onclick="closeDemo()">✕ Close</button></div>
   <div class="demo-inner dview-cust">
     <div class="d-note">Sample business — this is the kind of site I'd build for an auto shop or tire store.</div>
@@ -1748,7 +1762,7 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
     <div class="ma-hero"><div class="x-wrap">
       <div>
         <span class="ma-rate"><b>★ 4.9</b> rated by local drivers</span>
-        <div class="ma-h1">Car care that <span>fits your day.</span></div>
+        <h2 class="ma-h1">Car care that <span>fits your day.</span></h2>
         <p class="ma-lede">Tires, oil changes, brakes and repairs. Book online in about a minute, and we text you when it's ready.</p>
         <div class="ma-car"><svg viewBox="0 0 400 170" aria-hidden="true"><rect width="400" height="170" rx="20" fill="#e8f0ff"/><ellipse cx="208" cy="142" rx="168" ry="9" fill="#cdd9ef"/><path d="M58 126 q2-32 42-40 l42-28 q14-8 34-8 h70 q22 0 38 14 l28 24 q38 4 48 20 q6 10 4 20 z" fill="#0f1a2b"/><path d="M150 64 h44 v26 h-68 z M204 64 h40 q12 0 22 10 l14 16 h-76 z" fill="#9bb7e8"/><rect x="350" y="104" width="12" height="6" rx="2" fill="#fff"/><rect x="60" y="106" width="10" height="7" rx="2" fill="#e23b2e"/><g><circle cx="118" cy="128" r="23" fill="#1b2638"/><circle cx="118" cy="128" r="10" fill="#cdd9ef"/><circle cx="300" cy="128" r="23" fill="#1b2638"/><circle cx="300" cy="128" r="10" fill="#cdd9ef"/></g></svg></div>
       </div>
@@ -1760,7 +1774,7 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
           <button class="ma-chip" onclick="pickAndScroll('auto','f-auto-svc','Brakes')">Brakes<small>1 to 2 hrs</small></button>
           <button class="ma-chip" onclick="pickAndScroll('auto','f-auto-svc','Alignment')">Alignment<small>about 1 hr</small></button>
         </div>
-        <span class="ma-go" onclick="scrollToForm('auto')">Book an appointment</span>
+        <button type="button" class="ma-go" onclick="scrollToForm('auto')">Book an appointment</button>
         <div class="ma-callrow">Rather talk? <a href="tel:+18125550100">(812) 555-0100</a></div>
       </div>
     </div></div>
@@ -1770,7 +1784,7 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
       <div><i><svg class="ic-svg" aria-hidden="true"><use href="#i-shield"/></svg></i>Warranty on parts &amp; labor</div>
     </div></div>
     <div class="x-sec"><div class="x-wrap">
-      <div class="ma-h2">Our services</div><div class="ma-h2s">One shop for the whole car.</div>
+      <h3 class="ma-h2">Our services</h3><div class="ma-h2s">One shop for the whole car.</div>
       <div class="ma-svcs">
         <div class="ma-svc"><div class="ic"><svg class="ic-svg" aria-hidden="true"><use href="#i-tire"/></svg></div><h4>New &amp; used tires</h4><p>All major brands, mounted and balanced.</p><em>about 1 hr</em></div>
         <div class="ma-svc"><div class="ic"><svg class="ic-svg" aria-hidden="true"><use href="#i-droplet"/></svg></div><h4>Oil changes</h4><p>Quick, honest oil and filter service.</p><em>about 30 min</em></div>
@@ -1781,23 +1795,23 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
       </div>
     </div></div>
     <div class="x-sec" style="padding-top:0"><div class="x-wrap">
-      <div class="ma-h2">Book an appointment</div><div class="ma-h2s">We confirm by text, usually within the hour.</div>
+      <h3 class="ma-h2">Book an appointment</h3><div class="ma-h2s">We confirm by text, usually within the hour.</div>
       <div class="ma-formcard">
       <div id="f-auto-wrap">
         <div class="d-form">
-          <div class="d-frow"><label>Name</label><input id="f-auto-name" type="text" placeholder="Your name"></div>
-          <div class="d-frow"><label>Phone</label><input id="f-auto-phone" type="tel" placeholder="(812) 555-0123"></div>
-          <div class="d-frow"><label>Service</label><select id="f-auto-svc"><option>Oil change</option><option>New tires</option><option>Brakes</option><option>Alignment</option><option>Diagnostics</option><option>Battery</option></select></div>
-          <div class="d-frow"><label>Vehicle</label><input id="f-auto-veh" type="text" placeholder="Year / make / model"></div>
-          <div class="d-frow full"><label>Preferred time</label><select id="f-auto-when"><option>Today</option><option>Tomorrow</option><option>This week</option><option>Next week</option></select></div>
-          <div class="d-frow full"><label>Details</label><textarea id="f-auto-det" placeholder="Anything we should know?"></textarea></div>
-          <div class="d-ferr" id="f-auto-err"></div>
+          <div class="d-frow"><label for="f-auto-name">Name</label><input id="f-auto-name" type="text" autocomplete="name" placeholder="Your name"></div>
+          <div class="d-frow"><label for="f-auto-phone">Phone</label><input id="f-auto-phone" type="tel" autocomplete="tel" placeholder="(812) 555-0123"></div>
+          <div class="d-frow"><label for="f-auto-svc">Service</label><select id="f-auto-svc"><option>Oil change</option><option>New tires</option><option>Brakes</option><option>Alignment</option><option>Diagnostics</option><option>Battery</option></select></div>
+          <div class="d-frow"><label for="f-auto-veh">Vehicle</label><input id="f-auto-veh" type="text" placeholder="Year / make / model"></div>
+          <div class="d-frow full"><label for="f-auto-when">Preferred time</label><select id="f-auto-when"><option>Today</option><option>Tomorrow</option><option>This week</option><option>Next week</option></select></div>
+          <div class="d-frow full"><label for="f-auto-det">Details</label><textarea id="f-auto-det" placeholder="Anything we should know?"></textarea></div>
+          <div class="d-ferr" role="alert" id="f-auto-err"></div>
           <button class="d-btn solid" onclick="sampleSubmit('auto')">Book it</button>
         </div>
       </div></div>
     </div></div>
     <div class="x-sec" style="padding-top:0"><div class="x-wrap">
-      <div class="ma-h2">How it works</div><div class="ma-h2s">No waiting room marathon.</div>
+      <h3 class="ma-h2">How it works</h3><div class="ma-h2s">No waiting room marathon.</div>
       <div class="ma-steps">
         <div class="ma-step"><b>1</b><div><h4>Book online</h4><p>Pick a service and a time that works.</p></div></div>
         <div class="ma-step"><b>2</b><div><h4>Drop it off</h4><p>Leave the keys and get on with your day.</p></div></div>
@@ -1805,15 +1819,15 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
       </div>
     </div></div>
     <div class="x-sec" style="padding-top:0"><div class="x-wrap">
-      <div class="ma-h2">What drivers say</div>
+      <h3 class="ma-h2">What drivers say</h3>
       <div class="ma-revs" style="margin-top:16px">
-        <div class="ma-rev"><div class="st">★★★★★</div><p>"Booked online at midnight, dropped the car off the next morning. No phone tag."</p><div class="who"><i aria-hidden="true"></i>Google review</div></div>
-        <div class="ma-rev"><div class="st">★★★★★</div><p>"Honest shop. Told me my brakes were fine when another place said replace them."</p><div class="who"><i aria-hidden="true"></i>Google review</div></div>
-        <div class="ma-rev"><div class="st">★★★★★</div><p>"Got a text when my tires were done. In and out before lunch."</p><div class="who"><i aria-hidden="true"></i>Google review</div></div>
+        <div class="ma-rev"><div class="st" role="img" aria-label="5 out of 5 stars">★★★★★</div><p>"Booked online at midnight, dropped the car off the next morning. No phone tag."</p><div class="who"><i aria-hidden="true"></i>Google review</div></div>
+        <div class="ma-rev"><div class="st" role="img" aria-label="5 out of 5 stars">★★★★★</div><p>"Honest shop. Told me my brakes were fine when another place said replace them."</p><div class="who"><i aria-hidden="true"></i>Google review</div></div>
+        <div class="ma-rev"><div class="st" role="img" aria-label="5 out of 5 stars">★★★★★</div><p>"Got a text when my tires were done. In and out before lunch."</p><div class="who"><i aria-hidden="true"></i>Google review</div></div>
       </div>
       <div class="ma-swipe">Swipe for more ›</div>
     </div></div>
-    <div class="x-wrap"><div class="ma-cta"><h3>Need service?</h3><p>Grab a time online. It takes about a minute.</p><span class="ma-go" onclick="scrollToForm('auto')">Book an appointment</span></div></div>
+    <div class="x-wrap"><div class="ma-cta"><h3>Need service?</h3><p>Grab a time online. It takes about a minute.</p><button type="button" class="ma-go" onclick="scrollToForm('auto')">Book an appointment</button></div></div>
     <div class="ma-foot">Main Street Auto &amp; Tire (sample) · Built by CM Digital</div>
   </div>
   <div class="demo-inner dview-owner hidden"><div class="board-mount" id="mount-auto"></div></div>
@@ -1836,22 +1850,26 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
   function ago(m){ if(m<1)return 'just now'; if(m<60)return m+' min ago'; var h=Math.floor(m/60); if(h<24)return h+' hr ago'; return Math.floor(h/24)+' days ago';}
 
   /* ---------- demo open/close ---------- */
+  var demoBack=null;
+  function setBehind(on){ document.querySelectorAll('body > nav, body > header, body > main, body > section, body > footer, #mbar').forEach(function(e){ e.inert=on; }); }
   function openDemo(id){
     var el=document.getElementById(id); if(!el) return;
     el.classList.remove('hidden'); el.scrollTop=0; document.body.style.overflow='hidden';
     var cust=el.querySelector('.dview-cust'), owner=el.querySelector('.dview-owner');
     if(cust) cust.classList.remove('hidden');
     if(owner) owner.classList.add('hidden');
-    el.querySelectorAll('.demo-toggle button').forEach(function(b){ b.classList.toggle('on', b.getAttribute('data-dview')==='cust'); });
+    el.querySelectorAll('.demo-toggle button').forEach(function(b){ b.classList.toggle('on', b.getAttribute('data-dview')==='cust'); b.setAttribute('aria-pressed', b.getAttribute('data-dview')==='cust'); });
     var bid=el.getAttribute('data-board'); if(bid && boardState[bid]){ boardState[bid].cur=null; renderBoard(bid); }
+    demoBack=document.activeElement; setBehind(true); el.querySelector('.close-btn').focus();
   }
   function closeDemo(){
     document.querySelectorAll('.demo-overlay').forEach(function(o){ o.classList.add('hidden'); });
     document.body.style.overflow='';
+    setBehind(false); if(demoBack){ demoBack.focus(); demoBack=null; }
   }
   function switchDemoView(btn){
     var ov=btn.closest('.demo-overlay'), view=btn.getAttribute('data-dview');
-    ov.querySelectorAll('.demo-toggle button').forEach(function(b){b.classList.toggle('on',b===btn);});
+    ov.querySelectorAll('.demo-toggle button').forEach(function(b){b.classList.toggle('on',b===btn);b.setAttribute('aria-pressed',b===btn);});
     ov.querySelector('.dview-cust').classList.toggle('hidden',view!=='cust');
     ov.querySelector('.dview-owner').classList.toggle('hidden',view!=='owner');
     ov.scrollTop=0;
@@ -1987,7 +2005,7 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
         (emg?'<div class="bd-emg">⚠ Emergency — needs a fast callback</div>':'')+
         '<div class="bd-rows">'+rows+'</div>'+
         '<div class="bd-actions"><a class="d-btn solid" href="tel:+1'+digits+'">Call</a><a class="d-btn ghost" href="sms:+1'+digits+'">Text</a></div>'+
-        '<div class="bd-status"><label>Update status</label><select class="bstatus" data-id="'+r.id+'">'+opts+'</select></div>'+
+        '<div class="bd-status"><label for="bstatus-'+bid+'">Update status</label><select class="bstatus" id="bstatus-'+bid+'" data-id="'+r.id+'">'+opts+'</select></div>'+
       '</div>';
   }
   function renderBoard(bid){
@@ -1995,8 +2013,8 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
     if(!cfg||!mt) return;
     if(st.cur){ mt.innerHTML=boardDetail(bid); return; }
     var recs=cfg.records;
-    var statsH=cfg.stats.map(function(s){ var n=recs.filter(s.t).length; return '<div class="bstat '+(s.cls||'')+(st.filter===s.f?' active':'')+'" data-f="'+s.f+'" role="button" tabindex="0"><b>'+n+'</b><span>'+s.l+'</span></div>'; }).join('');
-    var tabsH=cfg.tabs.map(function(t){return '<button class="'+(st.filter===t.f?'on':'')+'" data-f="'+t.f+'">'+t.l+'</button>';}).join('');
+    var statsH=cfg.stats.map(function(s){ var n=recs.filter(s.t).length; return '<div class="bstat '+(s.cls||'')+(st.filter===s.f?' active':'')+'" data-f="'+s.f+'" role="button" tabindex="0" aria-pressed="'+(st.filter===s.f)+'"><b>'+n+'</b><span>'+s.l+'</span></div>'; }).join('');
+    var tabsH=cfg.tabs.map(function(t){return '<button class="'+(st.filter===t.f?'on':'')+'" data-f="'+t.f+'" aria-pressed="'+(st.filter===t.f)+'">'+t.l+'</button>';}).join('');
     var shown=recs.filter(function(r){return cfg.filt(r,st.filter);});
     var listH=shown.length?shown.map(function(r){return boardCard(bid,r);}).join(''):'<div class="bempty">No '+cfg.noun+'s match.</div>';
     mt.innerHTML='<div class="btop"><h3>'+cfg.title+'</h3><p>'+cfg.subtitle+'</p><div class="bsummary">'+statsH+'</div></div>'+
@@ -2021,7 +2039,7 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
     var g=function(id){ var el=document.getElementById(id); return el?el.value.trim():''; };
     var name=g('f-'+bid+'-name'), phone=g('f-'+bid+'-phone');
     var errEl=document.getElementById('f-'+bid+'-err');
-    if(!name || !phone){ if(errEl) errEl.textContent='Please add your name and phone.'; return; }
+    if(!name || !phone){ if(errEl) errEl.textContent='Please add your name and phone.'; document.getElementById('f-'+bid+(name?'-phone':'-name')).focus(); return; }
     if(errEl) errEl.textContent='';
     var rec;
     if(bid==='dirt'){
@@ -2058,14 +2076,21 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
         '<h4>Request received!</h4>'+
         '<p>Thanks '+esc(name.split(' ')[0])+' — we’ll be in touch shortly.</p>'+
         '<p class="fd-tip">Now switch to <b>Owner view</b> up top — you’ll see this land on the board.</p></div>';
+      wrap.tabIndex=-1; wrap.focus({preventScroll:true});
     }
   }
   function showToast(msg){
-    var t=document.getElementById('cgm-toast');
-    if(!t){ document.body.insertAdjacentHTML('beforeend','<div id="cgm-toast" class="cgm-toast"><div class="tt"><svg class="ic-svg" aria-hidden="true"><use href="#i-mobile"/></svg> Text sent</div><div class="tb"></div></div>'); t=document.getElementById('cgm-toast'); }
+    var t=toastBox();
+    t.querySelector('.tt').hidden=false;
     t.querySelector('.tb').textContent=msg;
     t.classList.add('show');
-    clearTimeout(window._cgmTT); window._cgmTT=setTimeout(function(){t.classList.remove('show');},5600);
+    clearTimeout(window._cgmTT); window._cgmTT=setTimeout(function(){t.classList.remove('show');setTimeout(function(){if(!t.classList.contains('show')){t.querySelector('.tt').hidden=true;t.querySelector('.tb').textContent='';}},400);},5600);
+  }
+  toastBox();
+  function toastBox(){
+    var t=document.getElementById('cgm-toast');
+    if(!t){ document.body.insertAdjacentHTML('beforeend','<div id="cgm-toast" class="cgm-toast" role="status"><div class="tt" hidden><svg class="ic-svg" aria-hidden="true"><use href="#i-mobile"/></svg> Text sent</div><div class="tb"></div></div>'); t=document.getElementById('cgm-toast'); }
+    return t;
   }
 
   /* ---------- HVAC example: emergency picks, gas-smell notice, Comfort Club sign-up ---------- */
@@ -2080,7 +2105,7 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
     }
     function clubSubmit(){
       var name=val('f-club-name'), phone=val('f-club-phone'), err=document.getElementById('f-club-err');
-      if(!name||!phone){ if(err) err.textContent='Please add your name and phone.'; return; }
+      if(!name||!phone){ if(err) err.textContent='Please add your name and phone.'; document.getElementById(name?'f-club-phone':'f-club-name').focus(); return; }
       BOARDS.hvac.records.unshift({id:'GC-'+(sampleSeq.hvac++), name:name, phone:phone, loc:'—', svc:'Comfort Club sign-up',
         urgency:'New member', emg:false, club:true,
         detail:'System: '+(val('f-club-sys')||'Not sure')+'. Call to set up the plan and book the first tune-up.',
@@ -2092,6 +2117,7 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
           '<h4>You’re on the list!</h4>'+
           '<p>Thanks '+esc(name.split(' ')[0])+' — we’ll call to set up your plan.</p>'+
           '<p class="fd-tip">Now switch to <b>Owner view</b> up top — the sign-up is on the board.</p></div>';
+        wrap.tabIndex=-1; wrap.focus({preventScroll:true});
       }
     }
     ov.addEventListener('click',function(e){
@@ -2110,6 +2136,9 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
     ov.addEventListener('change',function(e){ if(e.target&&e.target.id==='f-hvac-svc') gasCheck(); });
   })();
 
+  /* boards are redrawn on every change, so put keyboard focus back where it was */
+  function refocus(ov,q){ var el=ov.querySelector(q)||ov.querySelector('.bstat'); if(el) el.focus({preventScroll:q!=='.bback'}); }
+
   /* ---------- delegated events (reliable on mobile) ---------- */
   document.addEventListener('click', function(e){
     var t=e.target;
@@ -2121,16 +2150,17 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
     if(!ov) return;
     var bid=ov.getAttribute('data-board'); if(!bid) return;
     var st=boardState[bid];
-    var stat=t.closest('.bstat'); if(stat){ st.filter=stat.getAttribute('data-f'); renderBoard(bid); return; }
-    var tab=t.closest('.btabs button'); if(tab){ st.filter=tab.getAttribute('data-f'); renderBoard(bid); return; }
-    var back=t.closest('.bback'); if(back){ st.cur=null; renderBoard(bid); return; }
-    var card=t.closest('.bcard'); if(card){ st.cur=card.getAttribute('data-id'); renderBoard(bid); return; }
+    var stat=t.closest('.bstat'); if(stat){ st.filter=stat.getAttribute('data-f'); renderBoard(bid); refocus(ov,'.bstat[data-f="'+st.filter+'"]'); return; }
+    var tab=t.closest('.btabs button'); if(tab){ st.filter=tab.getAttribute('data-f'); renderBoard(bid); refocus(ov,'.btabs [data-f="'+st.filter+'"]'); return; }
+    var back=t.closest('.bback'); if(back){ var was=st.cur; st.cur=null; renderBoard(bid); refocus(ov,'.bcard[data-id="'+was+'"]'); return; }
+    var card=t.closest('.bcard'); if(card){ st.cur=card.getAttribute('data-id'); renderBoard(bid); refocus(ov,'.bback'); return; }
   });
   document.addEventListener('change', function(e){
     var sel=e.target.closest?e.target.closest('.bstatus'):null;
     if(!sel) return;
     var ov=sel.closest('.demo-overlay'); if(!ov) return;
     changeBoardStatus(ov.getAttribute('data-board'), sel.getAttribute('data-id'), sel.value);
+    refocus(ov,'.bstatus');
   });
   document.addEventListener('keydown', function(e){
     if(e.key==='Escape'){ closeDemo(); return; }
@@ -2221,9 +2251,14 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
     var name=document.getElementById('c-name').value.trim();
     var need=document.getElementById('c-need').value;
     var contact=document.getElementById('c-contact').value.trim();
-    if(!name){ err.textContent='Please enter your name.'; return; }
-    if(!need){ err.textContent='Let me know what you need.'; return; }
-    if(!contact){ err.textContent='Please add how I can reach you.'; return; }
+    function fail(id,msg){
+      var el=document.getElementById(id);
+      err.textContent=msg; el.setAttribute('aria-invalid','true'); el.setAttribute('aria-describedby','c-err'); el.focus();
+    }
+    form.querySelectorAll('[aria-invalid]').forEach(function(x){ x.removeAttribute('aria-invalid'); x.removeAttribute('aria-describedby'); });
+    if(!name){ fail('c-name','Please enter your name.'); return; }
+    if(!need){ fail('c-need','Please choose what you would like.'); return; }
+    if(!contact){ fail('c-contact','Please add how I can reach you.'); return; }
     err.textContent='Sending…';
     var body=new URLSearchParams(new FormData(form)).toString();
     var wrap=document.getElementById('contact-form-wrap');
@@ -2235,7 +2270,7 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
         var msg=encodeURIComponent('Hi Chris, this is '+name+(document.getElementById('c-biz').value.trim()?' from '+document.getElementById('c-biz').value.trim():'')+'. I need: '+need+'. '+(document.getElementById('c-pkg-v').value?'Package: '+document.getElementById('c-pkg-v').value+'. ':'')+document.getElementById('c-msg').value.trim()+' ('+document.getElementById('c-how').value+': '+contact+')');
         wrap.innerHTML='<div class="send-fail"><h3>That didn’t go through</h3><p>Sorry about that. Text it to me instead — I’ve filled in the message for you.</p><a class="btn btn-amber" href="sms:+18125820112?&body='+msg+'">Text Chris</a></div>';
       })
-      .then(function(){ wrap.scrollIntoView({behavior:'smooth', block:'center'}); });
+      .then(function(){ wrap.scrollIntoView({behavior:'smooth', block:'center'}); wrap.tabIndex=-1; wrap.focus({preventScroll:true}); });
   }
 </script>
 <script>

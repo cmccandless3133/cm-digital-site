@@ -19,7 +19,7 @@
 
 <header class="nav">
 <div class="wrap nav__row">
-<a class="logo" href="#top" aria-label="Puckett Heating and Air, home"><span class="logo__dot" aria-hidden="true"></span>puckett<span class="logo__sub">heating &amp; air</span></a>
+<a class="logo" href="#top" aria-label="Puckett heating &amp; air, home"><span class="logo__dot" aria-hidden="true"></span>puckett<span class="logo__sub">heating &amp; air</span></a>
 <a class="nav__call" href="tel:+18122056163">Call (812) 205-6163</a>
 </div>
 </header>
@@ -92,8 +92,8 @@
 <form class="demo-form" aria-describedby="fn">
 <p class="demo-form__note" id="fn">Send a few details and ask for a call back.</p>
 <div class="demo-form__row">
-<label>Name<input type="text"></label>
-<label>Phone<input type="tel"></label>
+<label>Name<input type="text" autocomplete="name"></label>
+<label>Phone<input type="tel" autocomplete="tel"></label>
 </div>
 <label>Service needed
 <select><option>Heating</option><option>Air conditioning</option><option>Seasonal service</option><option>Estimate</option></select>
@@ -119,7 +119,7 @@
 </div>
 </div>
 </footer>
-<div class="callbar"><a href="tel:+18122056163" aria-label="Call Puckett Heating &amp; Air at (812) 205-6163">Call (812) 205-6163</a></div>
+<div class="callbar"><a href="tel:+18122056163">Call (812) 205-6163</a></div>
 <script>document.querySelectorAll("form.demo-form").forEach(function(f){f.addEventListener("submit",function(e){e.preventDefault();var m=f.querySelector(".form-thanks");m.textContent="Thanks! This is a sample site, so nothing was sent.";m.hidden=false;});});</script>
 </body>
 </html>

@@ -115,9 +115,9 @@
 <p>Send a few details and ask for a call back. If the heat&rsquo;s out right now, calling is the fastest way through.</p>
 <a class="btn" href="tel:+18127796663">Call (812) 779-6663</a>
 </div>
-<form class="demo-form" aria-describedby="form-flag">
-<label>Name<input type="text" name="name" autocomplete="off"></label>
-<label>Phone<input type="tel" name="phone" autocomplete="off"></label>
+<form class="demo-form">
+<label>Name<input type="text" autocomplete="name" name="name"></label>
+<label>Phone<input type="tel" autocomplete="tel" name="phone"></label>
 <label>What&rsquo;s going on?
 <select name="topic"><option>Heating problem</option><option>Cooling problem</option><option>Replacement quote</option><option>Something else</option></select>
 </label>
@@ -143,7 +143,7 @@
 </div>
 </div>
 </footer>
-<div class="callbar"><a href="tel:+18127796663" aria-label="Call Princeton Heating &amp; Cooling at (812) 779-6663">Call (812) 779-6663</a></div>
+<div class="callbar"><a href="tel:+18127796663">Call (812) 779-6663</a></div>
 <script>document.querySelectorAll("form.demo-form").forEach(function(f){f.addEventListener("submit",function(e){e.preventDefault();var m=f.querySelector(".form-thanks");m.textContent="Thanks! This is a sample site, so nothing was sent.";m.hidden=false;});});</script>
 </body>
 </html>

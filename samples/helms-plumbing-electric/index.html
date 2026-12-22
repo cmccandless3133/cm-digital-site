@@ -105,15 +105,15 @@
 <p>Pick the trade, describe what&rsquo;s happening, and ask for a call back. Water on the floor or sparks? Call right away.</p>
 <a class="btn" href="tel:+18128972968">Call (812) 897-2968</a>
 </div>
-<form class="demo-form" aria-describedby="flag7">
+<form class="demo-form">
 <fieldset>
 <legend>Which trade?</legend>
 <label class="radio"><input type="radio" name="trade" value="plumbing"> Plumbing</label>
 <label class="radio"><input type="radio" name="trade" value="electrical"> Electrical</label>
 <label class="radio"><input type="radio" name="trade" value="both"> Both</label>
 </fieldset>
-<label>Name<input type="text" name="name" autocomplete="off"></label>
-<label>Phone<input type="tel" name="phone" autocomplete="off"></label>
+<label>Name<input type="text" autocomplete="name" name="name"></label>
+<label>Phone<input type="tel" autocomplete="tel" name="phone"></label>
 <label>What&rsquo;s happening?<textarea name="job" rows="3"></textarea></label>
 <button type="submit">Send job details</button>
 <p class="form-thanks" role="status" aria-live="polite" hidden></p>
@@ -135,7 +135,7 @@
 </div>
 </div>
 </footer>
-<div class="callbar"><a href="tel:+18128972968" aria-label="Call Helms Plumbing &amp; Electric at (812) 897-2968">Call (812) 897-2968</a></div>
+<div class="callbar"><a href="tel:+18128972968">Call (812) 897-2968</a></div>
 <script>document.querySelectorAll("form.demo-form").forEach(function(f){f.addEventListener("submit",function(e){e.preventDefault();var m=f.querySelector(".form-thanks");m.textContent="Thanks! This is a sample site, so nothing was sent.";m.hidden=false;});});</script>
 </body>
 </html>

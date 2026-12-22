@@ -19,7 +19,7 @@
 
 <header class="masthead">
 <div class="wrap masthead__row">
-<a class="wordmark" href="#top" aria-label="2 Morrows Heating and Cooling, home">
+<a class="wordmark" href="#top" aria-label="2 Morrows Heating &amp; Cooling, home">
 <span class="wordmark__num">2</span>
 <span class="wordmark__text"><em>Morrows</em><small>Heating &amp; Cooling</small></span>
 </a>
@@ -123,8 +123,8 @@ Call (812) 204-6767
 </div>
 <form class="demo-form" aria-describedby="form-note">
 <p id="form-note" class="demo-form__note">Send a few details and ask for a call back.</p>
-<label>Name<input type="text" name="name" autocomplete="off"></label>
-<label>Phone<input type="tel" name="phone" autocomplete="off"></label>
+<label>Name<input type="text" autocomplete="name" name="name"></label>
+<label>Phone<input type="tel" autocomplete="tel" name="phone"></label>
 <label>What do you need help with?
 <select name="need"><option>Heating</option><option>Air conditioning</option><option>Check-up</option><option>Estimate</option></select>
 </label>
@@ -149,7 +149,7 @@ Call (812) 204-6767
 </div>
 </div>
 </footer>
-<div class="callbar"><a href="tel:+18122046767" aria-label="Call 2 Morrows Heating and Cooling at (812) 204-6767">Call (812) 204-6767</a></div>
+<div class="callbar"><a href="tel:+18122046767">Call (812) 204-6767</a></div>
 <script>document.querySelectorAll("form.demo-form").forEach(function(f){f.addEventListener("submit",function(e){e.preventDefault();var m=f.querySelector(".form-thanks");m.textContent="Thanks! This is a sample site, so nothing was sent.";m.hidden=false;});});</script>
 </body>
 </html>

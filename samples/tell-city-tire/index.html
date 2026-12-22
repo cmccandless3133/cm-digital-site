@@ -6,7 +6,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--c1:#18202f;--c2:#ef4444;--c3:#f59e0b;--c4:#090d15;--on:#fff;--ink:#0f172a;--mut:#475569;--line:#e2e8f0;--bg:#f6f7fb;--card:#fff;--r:20px}
+:root{--tx:#b91c1c;--bt:#dc2626;--c1:#18202f;--c2:#ef4444;--c3:#f59e0b;--c4:#090d15;--on:#fff;--ink:#0f172a;--mut:#475569;--line:#e2e8f0;--bg:#f6f7fb;--card:#fff;--r:20px}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}html{scroll-behavior:smooth}
 body{margin:0;font:16px/1.55 "Plus Jakarta Sans",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:clip}
 button{font:inherit;color:inherit;cursor:pointer}a{color:inherit}
@@ -22,7 +22,7 @@ header .w{display:flex;align-items:center;justify-content:space-between;gap:12px
 .logo{width:42px;height:42px;border-radius:13px;flex:none;display:grid;place-items:center;color:#fff;font-weight:800;font-size:15px;letter-spacing:.02em;background:linear-gradient(135deg,var(--c1),var(--c2));box-shadow:0 6px 16px -6px var(--c2)}
 .bn{min-width:0}.bn b{display:block;font-size:16px;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.bn span{font-size:12.5px;color:var(--mut)}
 .pill{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:999px;font-weight:700;text-decoration:none;white-space:nowrap}
-.hcall{background:var(--c2);color:var(--on);padding:10px 16px;font-size:14.5px;box-shadow:0 8px 20px -10px var(--c2)}
+.hcall{background:var(--bt);color:var(--on);padding:10px 16px;font-size:14.5px;box-shadow:0 8px 20px -10px var(--c2)}
 .hcall .i{width:17px;height:17px}
 .hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(900px 420px at 85% -10%,color-mix(in srgb,var(--c3) 38%,transparent),transparent 60%),radial-gradient(700px 380px at -10% 110%,color-mix(in srgb,var(--c2) 42%,transparent),transparent 60%),linear-gradient(160deg,var(--c1),var(--c4));padding:44px 0 56px}
 .hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:34px 34px;mask-image:linear-gradient(180deg,#000 0,transparent 85%);-webkit-mask-image:linear-gradient(180deg,#000 0,transparent 85%)}
@@ -35,23 +35,23 @@ header .w{display:flex;align-items:center;justify-content:space-between;gap:12px
 .ctas{display:grid;gap:11px}
 .btn{display:flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:16px;padding:16px 20px;font-weight:800;font-size:17px;text-decoration:none;transition:transform .15s,box-shadow .15s}
 .btn:active{transform:scale(.98)}
-.btn-main{background:var(--c2);color:var(--on);box-shadow:0 14px 30px -12px var(--c2)}
-.btn-main small{font-weight:600;opacity:.85;font-size:14px}
+.btn-main{background:var(--bt);color:var(--on);box-shadow:0 14px 30px -12px var(--c2)}
+.btn-main small{font-weight:600;opacity:1;font-size:14px}
 .btn-glass{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);color:#fff;backdrop-filter:blur(8px)}
-.tap{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:color-mix(in srgb,currentColor 22%,transparent);font-size:12px;font-weight:800;line-height:1}
+.tap{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:#fff;color:#0f172a;font-size:12px;font-weight:800;line-height:1}
 .facts{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:22px;font-size:14px;color:rgba(255,255,255,.8)}
 .facts span{display:inline-flex;align-items:center;gap:7px}.facts .i{width:17px;height:17px;color:var(--c3)}
 .reach{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:24px;padding:18px;backdrop-filter:blur(12px);box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
-.reach h3{margin:2px 4px 12px;font-size:14px;font-weight:700;color:rgba(255,255,255,.75);text-transform:uppercase;letter-spacing:.08em}
+.reach h3{margin:2px 4px 12px;font-size:14px;font-weight:700;color:rgba(255,255,255,.88);text-transform:uppercase;letter-spacing:.08em}
 .row{display:flex;align-items:center;gap:13px;width:100%;text-align:left;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:12px 14px;margin-top:8px;color:#fff}
 .row:hover{background:rgba(255,255,255,.13)}
 .row .ib{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:rgba(255,255,255,.12);flex:none}
-.row b{display:block;font-size:15.5px}.row small{color:rgba(255,255,255,.7);font-size:13px}
+.row b{display:block;font-size:15.5px}.row small{color:rgba(255,255,255,.88);font-size:13px}
 .row,.mini{flex-wrap:wrap;row-gap:8px}.row>span:nth-child(2),.mini>span:nth-child(2){flex:1 1 150px}.row .tg,.mini .tg{flex:none;margin-left:auto}
 .tg{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.02em;border-radius:999px;padding:3px 9px;white-space:nowrap}
 .tg.inc{background:#dcfce7;color:#166534}.tg.add{background:#fef3c7;color:#92400e}
 section.s{padding:56px 0}
-.eyebrow{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--c2)}
+.eyebrow{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--tx)}
 .eyebrow .i{width:16px;height:16px}
 h2{font-size:clamp(26px,6vw,36px);line-height:1.12;letter-spacing:-.02em;margin:8px 0 10px}
 .sub{color:var(--mut);margin:0 0 24px;max-width:38em}
@@ -62,7 +62,7 @@ button.card:hover{transform:translateY(-2px);box-shadow:0 1px 2px rgba(15,23,42,
 .svc .tile{width:50px;height:50px;border-radius:15px;display:grid;place-items:center;color:#fff;background:linear-gradient(135deg,var(--c1),color-mix(in srgb,var(--c1) 55%,var(--c2)));margin-bottom:14px}
 .svc .tile .i{width:25px;height:25px}
 .svc b{display:block;font-size:18px;margin-bottom:4px}.svc span{color:var(--mut);font-size:15px}
-.svc .more{display:flex;align-items:center;gap:6px;margin-top:12px;font-size:14px;font-weight:700;color:var(--c2)}
+.svc .more{display:flex;align-items:center;gap:6px;margin-top:12px;font-size:14px;font-weight:700;color:var(--tx)}
 .svc .more .i{width:16px;height:16px}
 .svc.add{border-style:dashed;background:transparent;box-shadow:none;display:flex;flex-direction:column;justify-content:center}
 .svc.add .tile{background:#eef2f7;color:var(--mut)}
@@ -76,8 +76,8 @@ button.card:hover{transform:translateY(-2px);box-shadow:0 1px 2px rgba(15,23,42,
 .phone .top{display:flex;align-items:center;gap:10px;color:rgba(255,255,255,.7);font-size:13px;margin-bottom:12px}
 .dot{width:9px;height:9px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.2)}
 .bub{background:rgba(255,255,255,.08);border-radius:16px;padding:11px 13px;font-size:14.5px;margin-top:8px;max-width:88%}
-.bub.me{margin-left:auto;background:var(--c2);color:var(--on)}
-.bub small{display:block;font-size:11.5px;opacity:.7;margin-bottom:2px;font-weight:700}
+.bub.me{margin-left:auto;background:var(--bt);color:var(--on)}
+.bub small{display:block;font-size:11.5px;opacity:1;margin-bottom:2px;font-weight:700}
 .sum{margin-top:12px;background:#fff;color:var(--ink);border-radius:16px;padding:12px 14px;font-size:13.5px}
 .sum b{display:flex;align-items:center;gap:7px;font-size:13px;margin-bottom:4px}.sum b .i{width:16px;height:16px;color:var(--c2)}
 .feats{display:grid;gap:10px;margin:18px 0 22px}
@@ -93,18 +93,18 @@ button.card:hover{transform:translateY(-2px);box-shadow:0 1px 2px rgba(15,23,42,
 .days::-webkit-scrollbar{display:none}
 .opt{flex:none;border:1.5px solid var(--line);background:#fff;border-radius:14px;padding:10px 14px;font-weight:700;font-size:14.5px;min-width:62px;text-align:center}
 .opt small{display:block;font-weight:600;color:var(--mut);font-size:12px}
-.opt.on{border-color:var(--c2);background:color-mix(in srgb,var(--c2) 9%,#fff);color:var(--ink)}
+.opt.on{border-color:var(--tx);background:color-mix(in srgb,var(--c2) 9%,#fff);color:var(--ink)}
 .wins .opt{flex:1}
-input,textarea,select{width:100%;font:inherit;font-size:16px;padding:13px 14px;border:1.5px solid var(--line);border-radius:14px;background:#fff;color:var(--ink);outline:none;transition:border-color .15s,box-shadow .15s}
-input:focus,textarea:focus,select:focus{border-color:var(--c2);box-shadow:0 0 0 4px color-mix(in srgb,var(--c2) 15%,transparent)}
+input,textarea,select{width:100%;font:inherit;font-size:16px;padding:13px 14px;border:1.5px solid #64748b;border-radius:14px;background:#fff;color:var(--ink);outline:none;transition:border-color .15s,box-shadow .15s}
+input:focus,textarea:focus,select:focus{border-color:var(--tx);box-shadow:0 0 0 3px var(--tx)}
 textarea{min-height:96px;resize:vertical}
-form{display:grid;gap:10px}
+form{display:grid;gap:6px}form .fl{margin:8px 0 0}form .btn{margin-top:12px}
 .btn-dark{background:var(--ink);color:#fff;margin-top:6px}
-.btn-acc{background:var(--c2);color:var(--on);margin-top:14px;width:100%}
+.btn-acc{background:var(--bt);color:var(--on);margin-top:14px;width:100%}
 .ch{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:4px}
 .ch h3{margin:0;font-size:20px}
 .plan{display:flex;flex-direction:column;gap:14px;border-radius:24px;padding:24px;color:#fff;background:radial-gradient(500px 240px at 100% 0,color-mix(in srgb,var(--c3) 35%,transparent),transparent 60%),linear-gradient(135deg,var(--c1),var(--c4))}
-.plan h3{margin:0;font-size:22px}.plan p{margin:0;color:rgba(255,255,255,.8)}
+.plan h3{margin:0;font-size:22px}.plan p{margin:0;color:rgba(255,255,255,.9)}
 .plan .btn{background:#fff;color:var(--ink)}
 .rv .stars{display:flex;gap:2px;color:#f59e0b;margin-bottom:10px}.rv .stars svg{width:18px;height:18px}
 .rv p{margin:0 0 14px;color:var(--mut);font-style:italic}
@@ -127,13 +127,14 @@ footer .upd .i{width:16px;height:16px}
 .bar .b2{background:var(--ink);color:#fff}
 .fab{position:fixed;right:16px;bottom:150px;z-index:46;width:60px;height:60px;border-radius:50%;border:0;display:grid;place-items:center;color:var(--on);background:linear-gradient(135deg,var(--c2),color-mix(in srgb,var(--c2) 75%,var(--c1)));box-shadow:0 16px 30px -10px var(--c2)}
 .fab .i{width:27px;height:27px}
-.fab:after{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid var(--c2);opacity:.5;animation:ping 2.4s infinite}
+.fab:after{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid var(--c2);opacity:.5;animation:ping 2.4s 2}
 .fab .badge{position:absolute;top:-4px;right:-4px;background:#fff;color:var(--ink);font-size:10.5px;font-weight:800;border-radius:999px;padding:2px 6px;box-shadow:0 2px 6px rgba(0,0,0,.2)}
 @keyframes ping{0%{transform:scale(.9);opacity:.6}80%,100%{transform:scale(1.35);opacity:0}}
 .ov{position:fixed;inset:0;z-index:60;background:rgba(2,6,23,.55);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);opacity:0;pointer-events:none;transition:opacity .2s}
 .ov.on{opacity:1;pointer-events:auto}
-.sheet{position:fixed;left:0;right:0;bottom:0;z-index:61;max-height:88vh;overflow:auto;background:#fff;border-radius:26px 26px 0 0;padding:10px 20px calc(22px + env(safe-area-inset-bottom));transform:translateY(105%);transition:transform .28s cubic-bezier(.2,.8,.2,1);box-shadow:0 -20px 60px -20px rgba(0,0,0,.4)}
-.sheet.on{transform:none}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:61;max-height:88vh;overflow:auto;background:#fff;border-radius:26px 26px 0 0;padding:10px 20px calc(22px + env(safe-area-inset-bottom));transform:translateY(105%);visibility:hidden;transition:transform .28s cubic-bezier(.2,.8,.2,1),visibility 0s .28s;box-shadow:0 -20px 60px -20px rgba(0,0,0,.4)}
+.sheet.on{transform:none;visibility:visible;transition:transform .28s cubic-bezier(.2,.8,.2,1),visibility 0s}
+#sht:focus{outline:none}
 .grab{width:42px;height:5px;border-radius:9px;background:#cbd5e1;margin:0 auto 16px}
 .sh{display:flex;align-items:center;gap:12px;margin-bottom:6px}
 .sh .ib{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;color:#fff;background:linear-gradient(135deg,var(--c1),var(--c2));flex:none}
@@ -154,8 +155,8 @@ footer .upd .i{width:16px;height:16px}
  section.s{padding:84px 0}
  .bar{display:none}.fab{bottom:84px;right:24px}
  footer{padding-bottom:40px}
- .sheet{left:50%;right:auto;bottom:auto;top:50%;width:480px;border-radius:26px;transform:translate(-50%,-44%) scale(.96);opacity:0;pointer-events:none;transition:transform .22s,opacity .22s}
- .sheet.on{transform:translate(-50%,-50%);opacity:1;pointer-events:auto}.grab{display:none}
+ .sheet{left:50%;right:auto;bottom:auto;top:50%;width:480px;border-radius:26px;transform:translate(-50%,-44%) scale(.96);opacity:0;pointer-events:none;transition:transform .22s,opacity .22s,visibility 0s .22s}
+ .sheet.on{transform:translate(-50%,-50%);opacity:1;pointer-events:auto;transition:transform .22s,opacity .22s,visibility 0s}.grab{display:none}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.rev{opacity:1;transform:none}}
 </style></head><body>
@@ -167,7 +168,7 @@ footer .upd .i{width:16px;height:16px}
 <h1>Auto repair <em>in Tell City</em></h1>
 <p class="lead">Call and talk to a local shop.</p>
 <div class="ctas"><button class="btn btn-main" data-info="call"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.5 16.4v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 1.6 3.7 2 2 0 0 1 3.6 1.5h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L7.5 9.4a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.8 2z"/></svg> Call now <small>(812) 547-4511</small></button>
-<button class="btn btn-glass" data-info="book"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="17" rx="2.5"/><path d="M16 2.5v4M8 2.5v4M3 10h18"/></svg> Book online <span class="tap">i</span></button></div>
+<button class="btn btn-glass" data-info="book"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="17" rx="2.5"/><path d="M16 2.5v4M8 2.5v4M3 10h18"/></svg> Book online <span class="tap" aria-hidden="true">i</span></button></div>
 <div class="facts"><span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg> Local to Tell City</span><span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Hours added with you</span><span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5 16 16"/></svg> Built for Google search</span></div>
 </div>
 <div class="reach"><h3>Ways customers reach you</h3>
@@ -190,31 +191,31 @@ footer .upd .i{width:16px;height:16px}
 <div class="feats"><div class="feat"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Answers in Tell City Tire&rsquo;s name, day or night</span></div>
 <div class="feat"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Answers common questions like a real person</span></div>
 <div class="feat"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Emails you a summary right after each call</span></div></div>
-<div class="btnrow"><button class="btn btn-main" data-info="aicall"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 15l.8 2.2 2.2.8-2.2.8L19 21l-.8-2.2-2.2-.8 2.2-.8z"/></svg> How it works <span class="tap">i</span></button></div>
+<div class="btnrow"><button class="btn btn-main" data-info="aicall"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 15l.8 2.2 2.2.8-2.2.8L19 21l-.8-2.2-2.2-.8 2.2-.8z"/></svg> How it works <span class="tap" aria-hidden="true">i</span></button></div>
 <button class="mini" data-info="textback"><span class="ib"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 14.5a2 2 0 0 1-2 2H8l-5 4.5V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2zM7.5 8.5h9M7.5 12h6"/></svg></span><span><b>Missed-call text-back</b><small>Texts back callers you missed</small></span><span class="tg add">Optional add-on</span></button>
 </div>
-<div class="phone" aria-hidden="true"><div class="top"><span class="dot"></span>Sample call, answered by the assistant</div>
+<div class="phone" role="group" aria-label="Sample call"><div class="top"><span class="dot"></span>Sample call, answered by the assistant</div>
 <div class="bub"><small>Assistant</small>Thanks for calling Tell City Tire. How can I help?</div>
 <div class="bub me"><small>Caller</small>My truck is making a grinding noise when I brake.</div>
 <div class="bub"><small>Assistant</small>I can help with that. Can I get your name and the best number to reach you?</div>
 <div class="sum"><b><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="M22 7l-10 6.5L2 7"/></svg> Summary sent to your email</b>Caller name, callback number, address and what they need, right after the call.</div>
 </div></div></section>
 <section class="s" id="req"><div class="w two rev">
-<div class="card"><div class="ch"><h3>Book a service visit</h3><span class="tg add">Optional add-on</span></div><p class="sub" style="margin:0;font-size:15px">Pick a day and a time window. We confirm it with you.</p><span class="fl">Day</span><div class="days" id="days"></div><span class="fl">Time window</span><div class="wins"><button type="button" class="opt on">Morning<small>8 AM to 12 PM</small></button><button type="button" class="opt">Afternoon<small>12 PM to 5 PM</small></button></div><button class="btn btn-acc" data-info="book"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="17" rx="2.5"/><path d="M16 2.5v4M8 2.5v4M3 10h18"/></svg> Request this time <span class="tap">i</span></button></div>
+<div class="card"><div class="ch"><h3>Book a service visit</h3><span class="tg add">Optional add-on</span></div><p class="sub" style="margin:0;font-size:15px">Pick a day and a time window. We confirm it with you.</p><span class="fl">Day</span><div class="days" id="days" role="group" aria-label="Day"></div><span class="fl">Time window</span><div class="wins" role="group" aria-label="Time window"><button type="button" class="opt on" aria-pressed="true">Morning<small>8 AM to 12 PM</small></button><button type="button" class="opt" aria-pressed="false">Afternoon<small>12 PM to 5 PM</small></button></div><button class="btn btn-acc" data-info="book"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="17" rx="2.5"/><path d="M16 2.5v4M8 2.5v4M3 10h18"/></svg> Request this time <span class="tap" aria-hidden="true">i</span></button></div>
 <div class="card"><div class="ch"><h3>Ask for a call back</h3><span class="tg inc">Included</span></div><p class="sub" style="margin:0 0 6px;font-size:15px">Tell us what&rsquo;s going on and we&rsquo;ll call you back.</p>
-<form id="f"><input name="n" placeholder="Your name" autocomplete="off"><input name="p" placeholder="Phone number" inputmode="tel" autocomplete="off"><select name="s" aria-label="Service"><option value="">What do you need?</option><option>Auto repair</option><option>Tires and service</option></select><textarea name="m" placeholder="What&rsquo;s going on?"></textarea><button class="btn btn-dark" type="submit"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="M22 7l-10 6.5L2 7"/></svg> Send request</button></form></div>
+<form id="f"><label class="fl" for="f-n">Your name</label><input id="f-n" name="n" autocomplete="name"><label class="fl" for="f-p">Phone number</label><input id="f-p" name="p" type="tel" autocomplete="tel"><label class="fl" for="f-s">What do you need?</label><select id="f-s" name="s"><option value="">Pick one</option><option>Auto repair</option><option>Tires and service</option></select><label class="fl" for="f-m">What&rsquo;s going on?</label><textarea id="f-m" name="m"></textarea><button class="btn btn-dark" type="submit"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="M22 7l-10 6.5L2 7"/></svg> Send request</button></form></div>
 </div></section>
 
 <section class="s" style="padding-top:0"><div class="w rev">
 <span class="eyebrow"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> What customers say</span><h2>Your best Google reviews, right here</h2><p class="sub">Your real Google reviews would show here, with the customer&rsquo;s first name, once you pick your favorites.</p>
-<div class="grid"><div class="card rv"><div class="stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg></div><p>&ldquo;Your real Google review goes here.&rdquo;</p><div class="who"><span class="av"></span>Customer first name</div></div><div class="card rv"><div class="stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg></div><p>&ldquo;Your real Google review goes here.&rdquo;</p><div class="who"><span class="av"></span>Customer first name</div></div><div class="card rv"><div class="stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg></div><p>&ldquo;Your real Google review goes here.&rdquo;</p><div class="who"><span class="av"></span>Customer first name</div></div></div>
-<div class="gbtn"><button class="btn btn-soft" data-info="reviews"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="M22 7l-10 6.5L2 7"/></svg> Ask every customer for a review <span class="tap" style="background:#e2e8f0">i</span></button></div>
+<div class="grid"><div class="card rv"><div class="stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg></div><p>&ldquo;Your real Google review goes here.&rdquo;</p><div class="who"><span class="av"></span>Customer first name</div></div><div class="card rv"><div class="stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg></div><p>&ldquo;Your real Google review goes here.&rdquo;</p><div class="who"><span class="av"></span>Customer first name</div></div><div class="card rv"><div class="stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg></div><p>&ldquo;Your real Google review goes here.&rdquo;</p><div class="who"><span class="av"></span>Customer first name</div></div></div>
+<div class="gbtn"><button class="btn btn-soft" data-info="reviews"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="M22 7l-10 6.5L2 7"/></svg> Ask every customer for a review <span class="tap" aria-hidden="true" style="background:#e2e8f0">i</span></button></div>
 </div></section>
 <section class="s" style="padding-top:0"><div class="w two rev">
 <div class="card"><div class="ch"><h3>Hours</h3><button class="inf" style="position:static" data-info="hours" aria-label="About hours"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 16v-4.5M12 8h.01"/></svg></button></div><p style="margin:10px 0 0;font-weight:700">Call for hours.</p><p class="lab">Your listings don&rsquo;t show hours yet. We&rsquo;d add yours here.</p></div>
 <div class="card"><h3 style="margin:0 0 6px;font-size:20px">Where we work</h3>
 <div class="area"><span class="ib"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span><b>Tell City and nearby</b><span>Call to ask if we cover your area.</span></span></div>
-<button class="btn btn-soft" style="width:100%" data-info="google"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5 16 16"/></svg> Find us on Google <span class="tap" style="background:#e2e8f0">i</span></button></div>
+<button class="btn btn-soft" style="width:100%" data-info="google"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5 16 16"/></svg> Find us on Google <span class="tap" aria-hidden="true" style="background:#e2e8f0">i</span></button></div>
 </div></section>
 </main>
 <footer><div class="w"><div class="fb"><div class="logo" style="width:34px;height:34px;font-size:13px;border-radius:10px">TC</div>Tell City Tire</div>
@@ -224,7 +225,7 @@ Website design preview. Demo built for Tell City Tire by Chris McCandless, CM Di
 <button class="fab" data-info="chat" aria-label="Chat (sample)"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 14.5a2 2 0 0 1-2 2H8l-5 4.5V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span class="badge">Chat</span></button>
 <div class="ov" id="ov"></div>
 <div class="sheet" id="sh" role="dialog" aria-modal="true" aria-labelledby="sht"><div class="grab"></div>
-<div class="sh"><span class="ib" id="shi"></span><h3 id="sht"></h3><button class="x" id="shx" aria-label="Close">&times;</button></div>
+<div class="sh"><span class="ib" id="shi"></span><h3 id="sht" tabindex="-1"></h3><button class="x" id="shx" aria-label="Close">&times;</button></div>
 <div id="shb"></div>
 <div class="note"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 16v-4.5M12 8h.01"/></svg><span>This is a sample, so nothing was called, sent or saved. On your real site, this works for real.</span></div>
 <button class="btn" id="shok">Got it</button></div>
@@ -237,15 +238,16 @@ function open(k){var d=INFO[k];if(!d)return;
 document.getElementById('sht').textContent=d.title;
 document.getElementById('shi').innerHTML=ICONS[d.icon]||'';
 document.getElementById('shb').innerHTML=d.blocks.map(function(b){var a=b.tag==='Included'?'inc':'add';return '<div class="blk"><span class="tg '+a+'">'+esc(b.tag)+'</span><h4>'+esc(b.h)+'</h4><p>'+esc(b.t)+'</p></div>'}).join('');
-last=document.activeElement;ov.classList.add('on');sh.classList.add('on');sh.scrollTop=0;document.getElementById('shok').focus({preventScroll:true})}
-function close(){ov.classList.remove('on');sh.classList.remove('on');if(last&&last.focus)last.focus({preventScroll:true})}
+if(!sh.classList.contains('on'))last=document.activeElement;ov.classList.add('on');sh.classList.add('on');sh.scrollTop=0;behind(true);document.getElementById('sht').focus({preventScroll:true})}
+function behind(on){Array.prototype.forEach.call(document.querySelectorAll('.demo,header,.hero,main,footer,.bar,.fab'),function(e){e.inert=on})}
+function close(){if(!sh.classList.contains('on'))return;ov.classList.remove('on');sh.classList.remove('on');behind(false);if(last&&last.focus)last.focus({preventScroll:true})}
 document.addEventListener('click',function(e){var t=e.target.closest('[data-info]');if(t){e.preventDefault();open(t.getAttribute('data-info'));return}
-var o=e.target.closest('.opt');if(o){var g=o.parentNode;Array.prototype.forEach.call(g.children,function(x){x.classList.remove('on')});o.classList.add('on')}});
+var o=e.target.closest('.opt');if(o){var g=o.parentNode;Array.prototype.forEach.call(g.children,function(x){x.classList.remove('on');x.setAttribute('aria-pressed','false')});o.classList.add('on');o.setAttribute('aria-pressed','true')}});
 ov.addEventListener('click',close);document.getElementById('shx').addEventListener('click',close);document.getElementById('shok').addEventListener('click',close);
 document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
 document.addEventListener('submit',function(e){e.preventDefault();var f=e.target;open(f.getAttribute('data-k')||'form');f.reset()});
 var dd=document.getElementById('days');if(dd){var n=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],m=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],d=new Date(),c=0,h='';
-while(c<5){d.setDate(d.getDate()+1);if(d.getDay()===0||d.getDay()===6)continue;h+='<button type="button" class="opt'+(c===0?' on':'')+'">'+n[d.getDay()]+'<small>'+m[d.getMonth()]+' '+d.getDate()+'</small></button>';c++}dd.innerHTML=h}
+while(c<5){d.setDate(d.getDate()+1);if(d.getDay()===0||d.getDay()===6)continue;h+='<button type="button" class="opt'+(c===0?' on':'')+'" aria-pressed="'+(c===0)+'">'+n[d.getDay()]+'<small>'+m[d.getMonth()]+' '+d.getDate()+'</small></button>';c++}dd.innerHTML=h}
 if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
 document.querySelectorAll('.rev').forEach(function(x){io.observe(x)})}else{document.querySelectorAll('.rev').forEach(function(x){x.classList.add('in')})}
 })();

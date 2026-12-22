@@ -19,7 +19,7 @@
 
 <header class="head">
 <div class="wrap head__row">
-<a class="mark" href="#top" aria-label="Pund Heating and Air Conditioning, home">
+<a class="mark" href="#top" aria-label="Pund Heating &amp; Air Conditioning, home">
 <span class="mark__name">Pund</span>
 <span class="mark__rule" aria-hidden="true"></span>
 <span class="mark__sub">Heating &amp; Air Conditioning</span>
@@ -91,8 +91,8 @@
 </div>
 <form class="demo-form" aria-describedby="fnote">
 <p class="demo-form__note" id="fnote">Send a few details and ask for a call back.</p>
-<label>Name<input type="text"></label>
-<label>Phone<input type="tel"></label>
+<label>Name<input type="text" autocomplete="name"></label>
+<label>Phone<input type="tel" autocomplete="tel"></label>
 <label>Heating or cooling?
 <select><option>Heating</option><option>Air conditioning</option><option>Seasonal care</option><option>Estimate</option></select>
 </label>
@@ -117,7 +117,7 @@
 </div>
 </div>
 </footer>
-<div class="callbar"><a href="tel:+18128364450" aria-label="Call Pund Heating &amp; Air Conditioning at (812) 836-4450">Call (812) 836-4450</a></div>
+<div class="callbar"><a href="tel:+18128364450">Call (812) 836-4450</a></div>
 <script>document.querySelectorAll("form.demo-form").forEach(function(f){f.addEventListener("submit",function(e){e.preventDefault();var m=f.querySelector(".form-thanks");m.textContent="Thanks! This is a sample site, so nothing was sent.";m.hidden=false;});});</script>
 </body>
 </html>

@@ -19,7 +19,7 @@
 
 <header class="top">
 <div class="wrap top__row">
-<a class="mark" href="#top" aria-label="Bettag Plumbing and Heating, home">
+<a class="mark" href="#top" aria-label="Bettag Plumbing Heating, home">
 <span class="mark__name">Bettag</span>
 <span class="mark__trades"><span class="t-p">Plumbing</span><span class="t-h">Heating</span></span>
 </a>
@@ -108,8 +108,8 @@
 <label class="chk"><input type="radio" name="trade"> Plumbing</label>
 <label class="chk"><input type="radio" name="trade"> Heating</label>
 </fieldset>
-<label>Name<input type="text"></label>
-<label>Phone<input type="tel"></label>
+<label>Name<input type="text" autocomplete="name"></label>
+<label>Phone<input type="tel" autocomplete="tel"></label>
 <label>Describe the job<textarea rows="3"></textarea></label>
 <button type="submit">Request a quote</button>
 <p class="form-thanks" role="status" aria-live="polite" hidden></p>
@@ -131,7 +131,7 @@
 </div>
 </div>
 </footer>
-<div class="callbar"><a href="tel:+18123671561" aria-label="Call Bettag Plumbing &amp; Heating at (812) 367-1561">Call (812) 367-1561</a></div>
+<div class="callbar"><a href="tel:+18123671561">Call (812) 367-1561</a></div>
 <script>document.querySelectorAll("form.demo-form").forEach(function(f){f.addEventListener("submit",function(e){e.preventDefault();var m=f.querySelector(".form-thanks");m.textContent="Thanks! This is a sample site, so nothing was sent.";m.hidden=false;});});</script>
 </body>
 </html>

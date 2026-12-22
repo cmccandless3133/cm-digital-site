@@ -19,7 +19,7 @@
 
 <header class="dispatch">
 <div class="wrap d-row">
-<a class="wm" href="#top" aria-label="Fox Towing and Recovery, top of page"><span class="wm-fox">FOX</span><span class="wm-sub">Towing &amp; Recovery</span></a>
+<a class="wm" href="#top" aria-label="Fox Towing &amp; Recovery, top of page"><span class="wm-fox">FOX</span><span class="wm-sub">Towing &amp; Recovery</span></a>
 <p class="live"><span class="beacon" aria-hidden="true"></span>Open 24 hours, every day</p>
 <a class="btn btn-sm" href="tel:+18124618495">Call (812) 461-8495</a>
 </div>
@@ -106,10 +106,10 @@
 <p class="urgent"><strong>Stuck on the road right now?</strong> Don&rsquo;t wait on a form. Call <a href="tel:+18124618495">(812) 461-8495</a>, any hour.</p>
 <a class="btn" href="tel:+18124618495">Call (812) 461-8495</a>
 </div>
-<form class="demo-form" aria-describedby="flag15">
-<label>Your name<input type="text" name="name" autocomplete="off"></label>
-<label>Callback number<input type="tel" name="phone" autocomplete="off"></label>
-<label>Where are you?<input type="text" name="where" autocomplete="off"></label>
+<form class="demo-form">
+<label>Your name<input type="text" autocomplete="name" name="name"></label>
+<label>Callback number<input type="tel" autocomplete="tel" name="phone"></label>
+<label>Where are you?<input type="text" name="where"></label>
 <label>What happened?<select name="what"><option>Broken down</option><option>Off the road</option><option>Collision</option><option>Move a vehicle</option></select></label>
 <button type="submit">Send dispatch request</button>
 <p class="form-thanks" role="status" aria-live="polite" hidden></p>
@@ -132,7 +132,7 @@
 </div>
 </div>
 </footer>
-<div class="callbar"><a href="tel:+18124618495" aria-label="Call Fox Towing and Recovery at (812) 461-8495">Call (812) 461-8495</a></div>
+<div class="callbar"><a href="tel:+18124618495">Call (812) 461-8495</a></div>
 <script>document.querySelectorAll("form.demo-form").forEach(function(f){f.addEventListener("submit",function(e){e.preventDefault();var m=f.querySelector(".form-thanks");m.textContent="Thanks! This is a sample site, so nothing was sent.";m.hidden=false;});});</script>
 </body>
 </html>

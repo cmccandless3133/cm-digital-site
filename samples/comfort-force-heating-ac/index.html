@@ -19,7 +19,7 @@
 
 <header class="bar">
 <div class="wrap bar-row">
-<a class="logo" href="#top" aria-label="Comfort Force Heating &amp; AC, top of page"><span class="logo-dot" aria-hidden="true"></span>Comfort<span class="logo-f">Force</span></a>
+<a class="logo" href="#top" aria-label="Comfort Force, top of page"><span class="logo-dot" aria-hidden="true"></span>Comfort<span class="logo-f">Force</span></a>
 <a class="btn btn-sm" href="tel:+18123858633">Call (812) 385-8633</a>
 </div>
 </header>
@@ -90,10 +90,10 @@
 <p>Send a few details and ask for a call back. Need it looked at today? A phone call is quickest.</p>
 <a class="btn" href="tel:+18123858633">Call (812) 385-8633</a>
 </div>
-<form class="demo-form" aria-describedby="flag11">
+<form class="demo-form">
 <div class="two">
-<label>Name<input type="text" name="name" autocomplete="off"></label>
-<label>Phone<input type="tel" name="phone" autocomplete="off"></label>
+<label>Name<input type="text" autocomplete="name" name="name"></label>
+<label>Phone<input type="tel" autocomplete="tel" name="phone"></label>
 </div>
 <label>Heating or cooling?<select name="kind"><option>Heating</option><option>Air conditioning</option><option>Not sure</option></select></label>
 <label>What&rsquo;s it doing?<textarea name="msg" rows="3"></textarea></label>
@@ -118,7 +118,7 @@
 </div>
 </div>
 </footer>
-<div class="callbar"><a href="tel:+18123858633" aria-label="Call Comfort Force Heating &amp; AC at (812) 385-8633">Call (812) 385-8633</a></div>
+<div class="callbar"><a href="tel:+18123858633">Call (812) 385-8633</a></div>
 <script>document.querySelectorAll("form.demo-form").forEach(function(f){f.addEventListener("submit",function(e){e.preventDefault();var m=f.querySelector(".form-thanks");m.textContent="Thanks! This is a sample site, so nothing was sent.";m.hidden=false;});});</script>
 </body>
 </html>

@@ -19,7 +19,7 @@ h1,h2,h3{font-family:var(--head);color:#fff;margin:0;line-height:1;text-transfor
 .wm-fox{font-family:var(--head);font-weight:700;font-size:1.7rem;color:#fff;letter-spacing:.06em;line-height:1}
 .wm-sub{font-family:var(--head);font-weight:400;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--amber);display:none}
 .live{display:flex;order:3;width:100%;justify-content:center;padding-top:7px;border-top:1px solid var(--line);font-size:.8rem !important;margin:0;align-items:center;gap:8px;font-weight:600;font-size:.9rem;color:#fff;letter-spacing:.04em;text-transform:uppercase}
-.beacon{width:10px;height:10px;border-radius:50%;background:var(--red);box-shadow:0 0 0 0 rgba(255,77,31,.7);animation:pulse 1.8s infinite}
+.beacon{width:10px;height:10px;border-radius:50%;background:var(--red);box-shadow:0 0 0 0 rgba(255,77,31,.7);animation:pulse 1.8s 2}
 @keyframes pulse{70%{box-shadow:0 0 0 10px rgba(255,77,31,0)}100%{box-shadow:0 0 0 0 rgba(255,77,31,0)}}
 @media (prefers-reduced-motion:reduce){.beacon{animation:none}}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--red);color:#fff;text-decoration:none;font-family:var(--head);font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:15px 24px;border-radius:3px;font-size:1.08rem;transition:background .15s}
