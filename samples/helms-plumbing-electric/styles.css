@@ -1,7 +1,7 @@
 @font-face{font-family:"Zilla Slab";src:url(assets/fonts/zilla-600.woff2) format("woff2");font-weight:600;font-display:swap}
 @font-face{font-family:"Zilla Slab";src:url(assets/fonts/zilla-700.woff2) format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:"Libre Franklin";src:url(assets/fonts/franklin.woff2) format("woff2");font-weight:100 900;font-display:swap}
-:root{--cream:#F4EEE2;--cream2:#EBE2D0;--paper:#FBF8F1;--navy:#1E2F4D;--navy2:#2C4470;--brass:#C19A4B;--brass-d:#9A7630;--ink:#24282F;--muted:#5A5E66;--line:#D8CCB2;
+:root{--cream:#F4EEE2;--cream2:#EBE2D0;--paper:#FBF8F1;--navy:#1E2F4D;--navy2:#2C4470;--brass:#C19A4B;--brass-d:#80611f;--ink:#24282F;--muted:#5A5E66;--line:#D8CCB2;
 --slab:"Zilla Slab",Rockwell,Georgia,serif;--sans:"Libre Franklin",system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
@@ -109,3 +109,6 @@ body{padding-bottom:64px}
 }
 @media (max-width:359px){.callbar a{font-size:13px;padding:0 6px}}
 @media (max-width:768px){.callbar a{font-size:13.5px;padding:0 6px}}
+/* accessibility: text 4.5 to 1, field edges 3 to 1, focus ring that shows on any color */
+.demo-form.demo-form.demo-form :is(input,select,textarea){border-color:#737a80}
+.demo-form button:focus-visible,.callbar a:focus-visible{outline:3px solid #fff;outline-offset:0;box-shadow:0 0 0 6px #14202b}

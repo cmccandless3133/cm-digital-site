@@ -120,3 +120,7 @@ body{padding-bottom:64px}
 }
 @media (max-width:359px){.callbar a{font-size:13px;padding:0 6px}}
 .urgent{margin:14px 0 18px;border:2px solid var(--red);background:rgba(255,77,31,.1);padding:12px 14px;color:#fff}.urgent a{color:var(--amber);font-weight:700}
+/* accessibility: text 4.5 to 1, field edges 3 to 1, focus ring that shows on any color */
+.btn,.demo-form button,.callbar a{background:#cc350c}.btn:hover,.btn:focus-visible{background:#b32d08}
+.demo-form.demo-form.demo-form :is(input,select,textarea){border-color:#80858f}
+.demo-form button:focus-visible,.callbar a:focus-visible{outline:3px solid #fff;outline-offset:0;box-shadow:0 0 0 6px #14202b}

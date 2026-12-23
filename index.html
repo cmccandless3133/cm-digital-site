@@ -1089,6 +1089,12 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
 .th-light .demo-inner :focus-visible{outline:3px solid #fff;outline-offset:0;box-shadow:0 0 0 6px #1d4ed8}
 [tabindex="-1"]:focus{outline:none;box-shadow:none}
 footer .fmeta a,#pricing .pk-zero a,#pricing .pk-extra a,#pricing .pk-ai-note a{text-decoration:underline;text-underline-offset:3px}
+/* example form fields and status menus: edges 3 to 1, hint text 4.5 to 1 */
+.demo-overlay.demo-overlay.demo-overlay :is(.d-form input,.d-form select,.d-form textarea,.bstatus){border-color:#737a80}
+.demo-overlay.th-tow.th-tow :is(.d-form input,.d-form select,.d-form textarea,.bstatus),.demo-overlay.th-dirt.th-dirt .rx-quote :is(input,select,textarea){border-color:#80858f}
+.demo-overlay.th-tow.th-tow.th-tow :is(.d-form input,.d-form select,.d-form textarea):focus{border-color:var(--t-accent);box-shadow:0 0 0 2px var(--t-accent)}
+.th-light .d-form ::placeholder{color:#5d646c}
+.th-dirt .rx-quote .d-form ::placeholder{color:#a9a294}
 </style>
 </head>
 <body>

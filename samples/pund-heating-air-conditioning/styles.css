@@ -3,7 +3,7 @@
 @font-face{font-family:"Alegreya Sans";src:url(assets/fonts/alegreyasans-400.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Alegreya Sans";src:url(assets/fonts/alegreyasans-500.woff2) format("woff2");font-weight:500;font-display:swap}
 @font-face{font-family:"Alegreya Sans";src:url(assets/fonts/alegreyasans-700.woff2) format("woff2");font-weight:700;font-display:swap}
-:root{--stone:#efe8dc;--stone-2:#e5dccb;--paper:#faf6ef;--maroon:#6e1f2a;--maroon-d:#521620;--gold:#b8954a;--gold-d:#8f7032;--ink:#2b2220;--muted:#6a5c55;--line:#cdbfa6;--serif:"Libre Baskerville",Georgia,serif;--sans:"Alegreya Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+:root{--stone:#efe8dc;--stone-2:#e5dccb;--paper:#faf6ef;--maroon:#6e1f2a;--maroon-d:#521620;--gold:#b8954a;--gold-d:#7a5f28;--ink:#2b2220;--muted:#6a5c55;--line:#cdbfa6;--serif:"Libre Baskerville",Georgia,serif;--sans:"Alegreya Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--stone);color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.6;overflow-x:hidden}
@@ -119,3 +119,7 @@ body{padding-bottom:64px}
 }
 @media (max-width:359px){.callbar a{font-size:13px;padding:0 6px}}
 header.head{position:sticky;top:0;z-index:40}.contact__dl a{color:inherit}
+/* accessibility: text 4.5 to 1, field edges 3 to 1, focus ring that shows on any color */
+.rating .stars{color:#7a5f28}.contact__card dt{color:#d9b56a}
+.demo-form.demo-form.demo-form :is(input,select,textarea){border-color:#737a80}
+.demo-form button:focus-visible,.callbar a:focus-visible{outline:3px solid #fff;outline-offset:0;box-shadow:0 0 0 6px #14202b}

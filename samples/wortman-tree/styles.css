@@ -1,4 +1,4 @@
-:root{--pine:#1B3B2B;--pine2:#264d39;--cream:#F7F4EE;--parch:#EFE9DC;--cedar:#B85D3B;--cedar-d:#9c4b2d;--ink:#22302a;--muted:#55625a;--line:#d9d0bc;
+:root{--pine:#1B3B2B;--pine2:#264d39;--cream:#F7F4EE;--parch:#EFE9DC;--cedar:#ad5434;--cedar-d:#9c4b2d;--ink:#22302a;--muted:#55625a;--line:#d9d0bc;
 --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,"Times New Roman",serif;
 --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 *{box-sizing:border-box}
@@ -127,3 +127,7 @@ body{padding-bottom:64px}
 }
 @media (max-width:359px){.callbar a{font-size:13px;padding:0 6px}}
 .form-thanks{margin-top:16px}picture{display:contents}.stat-quote blockquote{font-style:normal;font-size:2.6rem;line-height:1;font-weight:700}.form-note a{color:var(--cedar-d);font-weight:700}
+/* accessibility: text 4.5 to 1, field edges 3 to 1, focus ring that shows on any color */
+.demo-form ::placeholder{color:#5c6761}
+.demo-form.demo-form.demo-form :is(input,select,textarea){border-color:#737a80}
+.demo-form button:focus-visible,.callbar a:focus-visible{outline:3px solid #fff;outline-offset:0;box-shadow:0 0 0 6px #14202b}

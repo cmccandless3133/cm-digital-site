@@ -1,7 +1,7 @@
 @font-face{font-family:"Space Grotesk";src:url(assets/fonts/spacegrotesk.woff2) format("woff2");font-weight:300 700;font-display:swap}
 @font-face{font-family:"Inter";src:url(assets/fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
 @font-face{font-family:"JetBrains Mono";src:url(assets/fonts/jbmono.woff2) format("woff2");font-weight:100 800;font-display:swap}
-:root{--night:#0e1b33;--night-2:#16264a;--night-3:#22365f;--ice:#e8edf2;--ice-2:#f4f7fa;--line:#cfd8e2;--sky:#3ba9f0;--sky-d:#1d86cc;--text:#0e1b33;--muted:#4b5d73;--grot:"Space Grotesk",system-ui,Arial,sans-serif;--sans:"Inter",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;--mono:"JetBrains Mono",ui-monospace,Menlo,monospace}
+:root{--night:#0e1b33;--night-2:#16264a;--night-3:#22365f;--ice:#e8edf2;--ice-2:#f4f7fa;--line:#cfd8e2;--sky:#3ba9f0;--sky-d:#1569a3;--text:#0e1b33;--muted:#4b5d73;--grot:"Space Grotesk",system-ui,Arial,sans-serif;--sans:"Inter",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;--mono:"JetBrains Mono",ui-monospace,Menlo,monospace}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--ice-2);color:var(--text);font-family:var(--sans);font-size:16.5px;line-height:1.6;overflow-x:hidden}
@@ -116,3 +116,6 @@ body{padding-bottom:64px}
 }
 @media (max-width:359px){.callbar a{font-size:13px;padding:0 6px}}
 header.nav{position:sticky;top:0;z-index:40}
+/* accessibility: text 4.5 to 1, field edges 3 to 1, focus ring that shows on any color */
+.demo-form.demo-form.demo-form :is(input,select,textarea){border-color:#7189b3}
+.demo-form button:focus-visible,.callbar a:focus-visible{outline:3px solid #fff;outline-offset:0;box-shadow:0 0 0 6px #14202b}
