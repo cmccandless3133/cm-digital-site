@@ -273,6 +273,14 @@ input:focus,select:focus,textarea:focus{border-color:var(--ice);outline:none;box
 input[type=text],input[type=tel],input[type=email],input[type=number],select,textarea{border-color:#6f7f8f}.search input,.acts select{border-color:#7c91a6}
 input:focus,select:focus,textarea:focus{border-color:var(--ice);box-shadow:0 0 0 3px var(--ice)}.search input:focus,.acts select:focus{border-color:#fff;box-shadow:0 0 0 3px #fff}
 </style>
+<style id="clear-badge">
+/* keep the bottom bar and chat clear of Netlify's corner badge (196 x 63 px, bottom right). The badge stays visible. */
+.bar{padding-bottom:calc(68px + env(safe-area-inset-bottom,0px))}
+.chatbtn{bottom:calc(144px + env(safe-area-inset-bottom,0px))}
+.chat{bottom:calc(210px + env(safe-area-inset-bottom,0px));max-height:56vh}
+.toast{bottom:calc(150px + env(safe-area-inset-bottom,0px))}
+body::after{content:"";display:block;height:60px}
+</style>
 
 <div class="demobar gut">
   <div class="wrap">
